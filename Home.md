@@ -1,2 +1,4 @@
 # Slab
-This is the home for the Slab wiki. This area will contain 
+Slab is an immediate mode GUI toolkit for the Love 2D framework. This library is designed to allow users to easily add this library to their existing Love 2D projects and quickly create tools to enable them to iterate on their ideas quickly. The user should be able to utilize this library with minimal integration steps and is completely written in Lua and utilizes the Love 2D API. No compiled binaries are required and the user will have access to the source so that they may make adjustments that meet the needs of their own projects and tools. Refer to main.lua and SlabTest.lua for additional example usage of this library.
+
+This page will be the central navigation point for all the documentation associated with Slab. Return back here if documentation for other pages is desired.
