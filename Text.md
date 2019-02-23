@@ -47,6 +47,7 @@ Slab.EndWindow()
 [[Images/Text/Text_Formatted.gif]]
 
 Texts have a few options that can be set to affect the displaying of the text.
+
 |Option|Type|Description|
 |:---:|---|---|
 |Color|Table|The color to render the text.|
@@ -58,12 +59,9 @@ Texts have a few options that can be set to affect the displaying of the text.
 |HoverColor|Table|The color to render the background if the IsSelected option is true.|
 
 Formatted Text has its own set of options as well.
+
 |Option|Type|Description|
 |:---:|---|---|
 |Color|Table|The color to render the text.|
 |W|Number|The width to restrict the text to. If this option is not specified, then the window width is used.|
-|Align|String|The alignment to use for this text. For more information, refer to the love documentation at https://love2d.org/wiki/AlignMode. Below are the available options:
-<br>center: Align text center.
-<br>left: Align text left.
-<br>right: Align text right.
-<br>justify: Align text both left and right.|
+|Align|String|The alignment to use for this text. For more information, refer to the love documentation at https://love2d.org/wiki/AlignMode. Below are the available options:<br>center: Align text center.<br>left: Align text left.<br>right: Align text right.<br>justify: Align text both left and right.|
