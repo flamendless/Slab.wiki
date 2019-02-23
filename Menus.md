@@ -35,7 +35,7 @@ if Slab.BeginMainMenuBar() then
 end
 ```
 
-[TODO]: Add gif for above.
+[[Images/Menus/Menu_File.gif]]
 
 ## Context Menus
 These are menus which are rendered above all other controls to allow the user to make a selection out of a list of items. These can be opened up through the menu bar, or through a right-click action from the user on a given window or control. Menus and menu items make up the context menu and menus can be nested to allow a tree options to be displayed.
@@ -55,7 +55,7 @@ if Slab.BeginContextMenuWindow() then
 end
 ```
 
-[TODO]: Gif of above.
+[[Images/Menus/Menu_ContextMenu_Void.gif]]
 
 Below is an example of creating context menus for different controls of a window.
 ```lua
@@ -76,7 +76,7 @@ if Slab.BeginContextMenuItem() then
 end
 ```
 
-[TODO]: Gif of above.
+[[Images/Menus/Menu_ContextMenu_Item.gif]]
 
 Below is an example of a context menu specific for a window.
 ```lua
@@ -92,7 +92,9 @@ end
 Slab.EndWindow()
 ```
 
-[TODO]: Add gif
+[[Images/Menus/Menu_ContextMenu_Window.gif]]
 
 ## Menu Items
 Menu items make up the contents of a context menu. When a menu item is clicked, the function will return true. There are currently two types of menu items supported. They are the standard menu items and a checked menu item.
+
+[[Images/Menus/Menu_MenuItems.gif]]
