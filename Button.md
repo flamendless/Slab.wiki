@@ -1,0 +1,1 @@
+Buttons are simple controls which respond to a user's left mouse click. They are simple to add to a window and respond to a click.
