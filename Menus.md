@@ -1,3 +1,8 @@
+# Table of Contents
+* [Main Menu Bar](#Main-Menu-Bar)
+* [Context Menus](#Context-Menus)
+* [Menu Items](#Menu-Items)
+
 ## Main Menu Bar
 This section describes the usage of the main menu bar. The main menu bar is rendered at the top of the window with menu items being added from left to right. When a menu item is clicked, a context menu is opened below the selected item. Creating the main menu bar can open anywhere in the code after the Slab.Update call. These functions should not be called within a BeginWindow/EndWindow call.
 ```lua
@@ -52,5 +57,42 @@ end
 
 [TODO]: Gif of above.
 
+Below is an example of creating context menus for different controls of a window.
 ```lua
+Slab.Button("My Button 1")
+
+if Slab.BeginContextMenuItem() then
+    Slab.MenuItem("My Button 1 Item 1")
+    Slab.MenuItem("My Button 1 Item 2")
+    Slab.EndContextMenu()
+end
+
+Slab.Button("My Button 2")
+
+if Slab.BeginContextMenuItem() then
+    Slab.MenuItem("My Button 2 Item 1")
+    Slab.MenuItem("My Button 2 Item 2")
+    Slab.EndContextMenu()
+end
 ```
+
+[TODO]: Gif of above.
+
+Below is an example of a context menu specific for a window.
+```lua
+Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
+Slab.Button("My Button")
+
+if Slab.BeginContextMenuWindow() then
+    Slab.MenuItem("My Window Item 1")
+    Slab.MenuItem("My Window Item 2")
+    Slab.EndContextMenu()
+end
+
+Slab.EndWindow()
+```
+
+[TODO]: Add gif
+
+## Menu Items
+Menu items make up the contents of a context menu. When a menu item is clicked, the function will return true. There are currently two types of menu items supported. They are the standard menu items and a checked menu item.
