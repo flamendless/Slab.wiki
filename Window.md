@@ -4,11 +4,11 @@ Creating windows are required to render any controls. Below is an example of cre
 Slab.BeginWindow('MyWindow', {Title = "My First Window"})
 Slab.EndWindow()
 ```
-[TODO]: Add image for above.
+[[Images/Windows/Window_Title.png]]
 
 Windows take in a unique Id to identify this window from other windows. Windows with a title bar are movable by default while windows without title bars are not.
 
-[TODO]: Add Gif showing window moving.
+[[Images/Windows/Window_Movable.gif]]
 
 Windows by default are set to automatically grow as controls are added to the window.
 ```lua
@@ -18,7 +18,7 @@ Slab.Text("Foo Bar")
 Slab.Text("This is a very long string")
 Slab.EndWindow()
 ```
-[TODO]: Add image of above.
+[[Images/Windows/Window_AutoSize.png]]
 
 If resizing the window is desired, then the flag 'AutoSizeWindow' must be set to false.
 ```lua
@@ -28,11 +28,11 @@ Slab.Text("Foo Bar")
 Slab.Text("This is a very long string")
 Slab.EndWindow()
 ```
-[TODO]: Add gif of above.
+[[Images/Windows/Window_Resizable.gif]]
 
 If the contents of a window cannot fit within the bounds of the window, then scroll bars will be rendered to allow the user to scroll within the window.
 
-[TODO]: Add gif of above.
+[[Images/Windows/Window_Scroll.gif]]
 
 Window behavior can be controlled through a table of options that is passed in as the second parameter. Below is the list of options available and what they do.
 
