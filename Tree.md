@@ -48,7 +48,7 @@ Slab.EndWindow()
 [[Images/Tree/Tree_Arrow.gif]]
 
 ## Options
-There are a few options which can be configured to change the behavior of the Input control.
+There are a few options which can be configured to change the behavior of the Tree control.
 
 |Option|Type|Description|
 |:---:|---|---|
