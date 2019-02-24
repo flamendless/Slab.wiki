@@ -47,7 +47,7 @@ There are a few options which can be configured to change the behavior of the In
 
 |Option|Type|Description|
 |:---:|---|---|
-|Label: [String|The text to be rendered for this tree item.|
+|Label|String|The text to be rendered for this tree item.|
 |Tooltip|String|The text to be rendered when the user hovers over this tree item.|
 |IsLeaf|Boolean|If this is true, this tree item will not be expandable/collapsable.|
 |OpenWithHighlight|Boolean|If this is true, the tree will be expanded/collapsed when the user hovers over the hot zone of this tree item. If this is false, the user must click the expand/collapse icon to interact with this tree item.|
