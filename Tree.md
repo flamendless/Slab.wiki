@@ -1,3 +1,8 @@
+##### Table of Contents
+* [Tree](#Tree)
+* [Options](#Options)
+
+## Tree
 Trees allow data to be viewed in hierarchy. Trees can also contain leaf nodes which have no children.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
