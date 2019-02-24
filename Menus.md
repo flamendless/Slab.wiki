@@ -1,4 +1,4 @@
-# Table of Contents
+##### Table of Contents
 * [Main Menu Bar](#Main-Menu-Bar)
 * [Context Menus](#Context-Menus)
 * [Menu Items](#Menu-Items)
