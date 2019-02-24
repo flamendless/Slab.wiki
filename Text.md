@@ -1,3 +1,11 @@
+##### Table of Contents
+* [Text](#Text)
+* [Text Selectable](#Text-Selectable)
+* [Text Formatted](#Text-Formatted)
+* [Text Options](#Text-Options)
+* [Text Formatted Options](#Text-Formatted-Options)
+
+## Text
 Text controls displays text on the current window. Slab currently offers three ways to control the text. Examples of each can be found below.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
@@ -9,6 +17,7 @@ Slab.EndWindow()
 
 [[Images/Text/Text_Basic.png]]
 
+## Text Selectable
 Selectable text will respond to user input. This is useful for building lists within the window.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
@@ -32,6 +41,7 @@ Slab.EndWindow()
 
 [[Images/Text/Text_Selectable.gif]]
 
+## Text Formatted
 Text can also be wrapped and aligned within the contents of the window. It will automatically adjust the wrapping as the window size changes.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window", AutoSizeWindow = false})
@@ -46,6 +56,7 @@ Slab.EndWindow()
 
 [[Images/Text/Text_Formatted.gif]]
 
+## Text Options
 Texts have a few options that can be set to affect the displaying of the text.
 
 |Option|Type|Description|
@@ -58,6 +69,7 @@ Texts have a few options that can be set to affect the displaying of the text.
 |SelectOnHover|Boolean|Returns true if the user is hovering over the hot zone of this text.|
 |HoverColor|Table|The color to render the background if the IsSelected option is true.|
 
+## Text Formatted Options
 Formatted Text has its own set of options as well.
 
 |Option|Type|Description|
