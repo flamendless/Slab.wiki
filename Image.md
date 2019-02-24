@@ -69,10 +69,10 @@ There are a few options which can be configured to change the behavior of the Im
 |:---:|---|---|
 |Image|Object|A user supplied image. This must be a valid Love image or the call will assert.|
 |Path|String|If the Image option is nil, then a path must be specified. Slab will load and manage the image resource.|
-|Rotation: [Number] The rotation value to apply when this image is drawn.
-|Scale: [Number] The scale value to apply to both the X and Y axis.
-|ScaleX: [Number] The scale value to apply to the X axis.
-|ScaleY: [Number] The scale value to apply to the Y axis.
-|Color: [Table] The color to use when rendering this image.
-|ReturnOnHover: [Boolean] Returns true when the mouse is hovered over the image.
-|ReturnOnClick: [Boolean] Returns true when the mouse is released over the image.
+|Rotation|Number|The rotation value to apply when this image is drawn.|
+|Scale|Number|The scale value to apply to both the X and Y axis.|
+|ScaleX|Number|The scale value to apply to the X axis.|
+|ScaleY|Number|The scale value to apply to the Y axis.|
+|Color|Table|The color to use when rendering this image.|
+|ReturnOnHover|Boolean|Returns true when the mouse is hovered over the image.|
+|ReturnOnClick|Boolean|Returns true when the mouse is released over the image.|
