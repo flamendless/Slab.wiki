@@ -1,4 +1,4 @@
-# Table of Contents
+##### Table of Contents
 * [Slab](#Slab)
 * [Integration](#Integration)
 * [Documentation](#Documentation)
@@ -36,14 +36,15 @@ end
 ## Documentation
 Below will be links to documentation for specific controls and functions available in Slab. Refer to these pages for more in-depth information about each control.
 * [Window](Window)
-* Menus
-* Separator
-* Button
-* Text
-* Check Box
-* Input
-* Tree
-* Combo Box
-* Image
-* Properties
-* Line Management
+* [Menus](Menu)
+* [Separator](Separator)
+* [Button](Button)
+* [Text](Text)
+* [Check Box](CheckBox)
+* [Input](Input)
+* [Tree](Tree)
+* [Combo Box](ComboBox)
+* [Image](Image)
+* [Properties](Properties)
+* [Cursor](Cursor)
+* [Tooltip](Tooltip)
