@@ -1,3 +1,8 @@
+##### Table of Contents
+* [Check Box](#Check-Box)
+* [Options](#Options)
+
+## Check Box
 Check boxes are controls that will display an empty box with an optional label. The function will return true if the user has clicked on the box. The code is then responsible for updating the checked flag to be passed back into the function. Below is an example usage of this control.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
