@@ -62,6 +62,10 @@ Slab.EndWindow()
 
 [[Images/Image/Image_Hover.gif]]
 
+Sub-rectangles can also be specified with an image.
+```lua
+```
+
 ## Options
 There are a few options which can be configured to change the behavior of the Image control.
 
@@ -76,3 +80,7 @@ There are a few options which can be configured to change the behavior of the Im
 |Color|Table|The color to use when rendering this image.|
 |ReturnOnHover|Boolean|Returns true when the mouse is hovered over the image.|
 |ReturnOnClick|Boolean|Returns true when the mouse is released over the image.|
+|SubX|Number|The X-coordinate used inside the given image.|
+|SubY|Number|The Y-coordinate used inside the given image.|
+|SubW|Number|The width used inside the given image.|
+|SubH|Number|The height used insided the given image.|
