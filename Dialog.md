@@ -29,7 +29,9 @@ Begins the dialog window with the given Id if it is open. If this function retur
 |Id|String|A string uniquely identifying this dialog box.|
 |Options|Table|List of options that control how this dialog box behaves. These are the same parameters found for BeginWindow, with some caveats. Certain options are overridden by the Dialog system. They are: X, Y, Layer, AllowFocus, AllowMove, and AutoSizeWindow.|
 
-|Return|Boolean|Returns true if the dialog with the given Id is open.|
+|Return|Description|
+|---|---|
+|Boolean|Returns true if the dialog with the given Id is open.|
 
 ### EndDialog
 Ends the dialog window if a call to BeginDialog returns true.
@@ -50,7 +52,9 @@ Opens a message box to be displayed to the user with a title and a message. Butt
 |:---:|---|---|
 |Buttons|Table|List of buttons to display with the message box. The order of the buttons are displayed from right to left.|
 
-|Return|String|The name of the button that was clicked. If none was clicked, an emtpy string is returned.|
+|Return|Description|
+|---|---|
+|String|The name of the button that was clicked. If none was clicked, an emtpy string is returned.|
 
 ### FileDialog
 Opens up a dialog box that displays a file explorer for opening or saving files or directories. This function does not create any file handles, it just returns the list of files selected by the user.
@@ -65,3 +69,12 @@ Opens up a dialog box that displays a file explorer for opening or saving files 
 |Directory|String|The starting directory when the file dialog is open. If none is specified, the dialog will start at love.filesystem.getSourceBaseDirectory and the dialog will remember the last directory navigated to by the user between calls to this function.|
 |Type|String|The type of file dialog to use. The options are:<br>openfile: This is the default method. The user will have access to both directories and files. However, only file selections are returned.<br>opendirectory: This type is used to filter the file dialog for directories only. No files will appearin the list.<br>savefile: This type is used to select a name of a file to save. The user will be prompted if they wish to overwrite an existing file.|
 |Filters|Table|A list of filters the user can select from when browsing files. The table can contain tables or strings.<br>Table: If a table is used for a filter, it should contain two elements. The first element is the filter while the second element is the description of the filter e.g. {"*.lua", "Lua Files"}<br>String: If a raw string is used, then it should just be the filter. It is recommended to use the table option since a description can be given for each filter.|
+
+|Return|Description|
+|---|---|
+|Table|Returns items for how the user interacted with this file dialog.|
+
+|Name|Type|Description|
+|:---:|---|---|
+|Button|String|The button the user clicked. Will either be OK or Cancel.|
+|Files|Table|An array of selected file items the user selected when OK is pressed. Will be empty otherwise.|
