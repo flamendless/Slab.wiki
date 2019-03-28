@@ -71,7 +71,9 @@ This function will render a tree item with an optional label. The tree can be ex
 |IsSelected|Boolean|If true, will render a highlight rectangle around the tree item.|
 |IsOpen|Boolean|Will force the tree item to be expanded.|
 
-|Return|Boolean|Returns true if this tree item is expanded. Slab.EndTree must be called if this returns true.|
+|Return|Description|
+|---|---|
+|Boolean|Returns true if this tree item is expanded. Slab.EndTree must be called if this returns true.|
 
 ### EndTree
 Finishes up any BeginTree calls if those functions return true.
