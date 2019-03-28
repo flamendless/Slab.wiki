@@ -48,3 +48,5 @@ Below will be links to documentation for specific controls and functions availab
 * [Properties](Properties)
 * [Cursor](Cursor)
 * [Tooltip](Tooltip)
+* [ListBox](ListBox)
+* [Dialog](Dialog)
