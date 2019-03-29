@@ -9,6 +9,9 @@
 	* [FileDialog](#FileDialog)
 
 ## Dialog
+
+[[Images/Dialog/Dialog_OpenFile.gif]]
+
 Dialog boxes are windows that rendered on top of everything else. These windows will consume input from all other windows and controls. These are useful for forcing users to interact with a window of importance, such as message boxes and file dialogs.
 
 ## API
@@ -40,6 +43,9 @@ Ends the dialog window if a call to BeginDialog returns true.
 Closes the currently active dialog box.
 
 ### MessageBox
+
+[[Images/Dialog/Dialog_MessageBox.png]]
+
 Opens a message box to be displayed to the user with a title and a message. Buttons can be specified through the options table which when clicked, the string of the button is returned. This function should be called every frame when a message box wants to be displayed.
 
 |Parameter|Type|Description|
@@ -57,6 +63,9 @@ Opens a message box to be displayed to the user with a title and a message. Butt
 |String|The name of the button that was clicked. If none was clicked, an emtpy string is returned.|
 
 ### FileDialog
+
+[[Images/Dialog/Dialog_OpenFile.png]]
+
 Opens up a dialog box that displays a file explorer for opening or saving files or directories. This function does not create any file handles, it just returns the list of files selected by the user.
 
 |Parameter|Type|Description|
