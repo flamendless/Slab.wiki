@@ -48,6 +48,16 @@ Closes the currently active dialog box.
 
 Opens a message box to be displayed to the user with a title and a message. Buttons can be specified through the options table which when clicked, the string of the button is returned. This function should be called every frame when a message box wants to be displayed.
 
+```lua
+if MessageBox then
+	local Result = Slab.MessageBox("Message Box", "This is a test message box.")
+
+	if Result ~= "" then
+		MessageBox = false
+	end
+end
+```
+
 |Parameter|Type|Description|
 |:---:|---|---|
 |Title|String|The title to display for the message box.|
@@ -67,6 +77,16 @@ Opens a message box to be displayed to the user with a title and a message. Butt
 [[Images/Dialog/Dialog_OpenFile.png]]
 
 Opens up a dialog box that displays a file explorer for opening or saving files or directories. This function does not create any file handles, it just returns the list of files selected by the user.
+
+```lua
+if OpenFile then
+	local Result = Slab.FileDialog({Type = 'openfile'})
+
+	if Result.Button ~= "" then
+		OpenFile = false
+	end
+end
+```
 
 |Parameter|Type|Description|
 |:---:|---|---|
