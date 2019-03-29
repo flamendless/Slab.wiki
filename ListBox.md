@@ -8,7 +8,33 @@
 	* [EndListBoxItem](#EndListBoxItem)
 
 ## List Box
+
+[[Images/ListBox/ListBox_Tiles.gif]]
+
 A list box is a scrollable region that contains a list of elements that a user can interact with. The API is flexible so that each element in the list can be rendered in any way desired. Below are a few examples on different ways a list box can be used.
+
+[[Images/ListBox/ListBox_Basic.gif]]
+
+```lua
+local Selected = nil
+
+Slab.BeginWindow('ListBox', {Title = "List Box", AutoSizeWindow = false})
+
+Slab.BeginListBox('ListBoxExample')
+for I = 1, 10, 1 do
+	Slab.BeginListBoxItem('ListBoxExample_Item_' .. I, {Selected = Selected == I})
+	Slab.Text("Item " .. I)
+
+	if Slab.IsListBoxItemClicked() then
+		Selected = I
+	end
+
+	Slab.EndListBoxItem()
+end
+Slab.EndListBox()
+
+Slab.EndWindow()
+```
 
 ## API
 Below is a list of function calls associated with the list box API.
