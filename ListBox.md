@@ -9,9 +9,9 @@
 
 ## List Box
 
-[[Images/ListBox/ListBox_Tiles.gif]]
-
 A list box is a scrollable region that contains a list of elements that a user can interact with. The API is flexible so that each element in the list can be rendered in any way desired. Below are a few examples on different ways a list box can be used.
+
+[[Images/ListBox/ListBox_Tiles.gif]]
 
 [[Images/ListBox/ListBox_Basic.gif]]
 
