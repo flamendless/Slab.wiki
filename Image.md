@@ -63,7 +63,21 @@ Slab.EndWindow()
 [[Images/Image/Image_Hover.gif]]
 
 Sub-rectangles can also be specified with an image.
+
+[[Images/Image/Image_SubImage.png]]
+
 ```lua
+Tiles = love.graphics.newImage("Assets/Textures/mapPack_spritesheet.png")
+
+Slab.Image('TileImage', {
+	Image = Tiles,
+	SubX = 0.0,
+	SubY = 0.0,
+	SubW = 64.0,
+	SubH = 64.0
+})
+Slab.SameLine({CenterY = true})
+Slab.Text(V.Name)
 ```
 
 ## Options
