@@ -1,3 +1,9 @@
+##### Table of Contents
+* [Overview](#Overview)
+* [API](#API)
+	* [Separator](#Separator)
+
+## Overview
 Separators are useful for splitting up controls from each, adding some spacing between them. Below are examples of spacing within a window and spacing within a context menu.
 
 ```lua
@@ -27,3 +33,9 @@ end
 ```
 
 [[Images/Separator/Separator_Menu.png]]
+
+## API
+Below is a list of functions associated with the Separator API.
+
+### Separator
+This functions renders a separator line in the window.

@@ -1,8 +1,8 @@
 ##### Table of Contents
-* [Input](#Input)
+* [Overview](#Overview)
 * [Options](#Options)
 
-## Input
+## Overview
 The input control allows the user to enter in text into an input box. This control is similar to input boxes found in other applications. These controls can be configured to return true upon every text entered or only when the user presses the 'Return' key. Below are some examples of how this control can be used.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
@@ -53,8 +53,16 @@ Slab.EndWindow()
 
 [[Images/Input/Input_Numbers.gif]]
 
-## Options
-There are a few options which can be configured to change the behavior of the Input control.
+## API
+Below is a list of functions associated with the Input API.
+
+### Input
+This function will render an input box for a user to input text in. This widget behaves like input boxes found in other applications. This function will only return true if it has focus and user has either input text or pressed the return key.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Id|String|A string that uniquely identifies this Input within the context of the window.|
+|Options|Table|List of options for how this Input will behave.|
 
 |Option|Type|Description|
 |:---:|---|---|
@@ -65,3 +73,18 @@ There are a few options which can be configured to change the behavior of the In
 |SelectColor|Table|The color used when the user is selecting text within the input box.|
 |SelectOnFocus|Boolean|When this input box is focused by the user, the text contents within the input will be selected. This is true by default.|
 |NumbersOnly|Boolean|When true, only numeric characters and the '.' character are allowed to be input into the input box. If no text is input, the input box will display '0'.|
+|W|Number|The width of the input box. By default, will be 150.0|
+|H|Number|The height of the input box. By default, will be the height of the current font.|
+|ReadOnly|Boolean|Whether this input field can be editable or not.|
+|Align|String|Aligns the text within the input box. Options are:<br>left: Aligns the text to the left. This will be set when this Input is focused.<br>center: Aligns the text in the center. This is the default for when the text is not focused.|
+
+|Return|Description|
+|---|---|
+|Boolean|Returns true if the user has pressed the return key while focused on this input box. If ReturnOnText is set to true, then this function will return true whenever the user has input any character into the input box.|
+
+### GetInputText
+Retrieves the text entered into the focused input box. Refer to the documentation for Slab.Input for an example on how to use this function.
+
+|Return|Description|
+|---|---|
+|String|Returns the text entered into the focused input box.|

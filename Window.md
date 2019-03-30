@@ -1,4 +1,13 @@
-# Windows
+##### Table of Contents
+* [Overview](#Overview)
+* [API](#API)
+	* [BeginWindow](#BeginWindow)
+	* [EndWindow](#EndWindow)
+	* [GetWindowPosition](#GetWindowPosition)
+	* [GetWindowSize](#GetWindowSize)
+	* [GetWindowContentSize](#GetWindowContentSize)
+
+## Overview
 Creating windows are required to render any controls. Below is an example of creating a simple window with a title bar.
 ```lua
 Slab.BeginWindow('MyWindow', {Title = "My First Window"})
@@ -34,7 +43,24 @@ If the contents of a window cannot fit within the bounds of the window, then scr
 
 [[Images/Windows/Window_Scroll.gif]]
 
-Window behavior can be controlled through a table of options that is passed in as the second parameter. Below is the list of options available and what they do.
+Windows, by default, will have sizers for all sides active. Through the SizerFilter option, only certain sides of a window can be resized.
+```lua
+Slab.BeginWindow('SizerExample', {Title = "SizerExample", AutoSizeWindow = false, SizerFilter = {'W', 'E'}})
+Slab.EndWindow()
+```
+
+[[Images/Windows/Window_SizerFilter.gif]]
+
+## API
+Below is a list of functions associated with the Window API.
+
+### BeginWindow
+This function begins the process of drawing widgets to a window. This function must be followed up with an EndWindow call to ensure proper behavior of drawing windows.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Id|String|A unique string identifying this window in the project.|
+|Options|Table|List of options that control how this window will behave.|
 
 |Option|Type|Description|
 |:---:|---|---|
@@ -62,3 +88,28 @@ Window behavior can be controlled through a table of options that is passed in a
 |ResetContent|Boolean|Determines if the window should reset any delta changes to its content size.|
 |ResetLayout|Boolean|Will reset the position, size, and content. Short hand for the above 3 flags.|
 |SizerFilter|Table|Specifies what sizers are enabled for the window. If nothing is specified, all sizers are available. The values can be: NW, NE, SW, SE, N, S, E, W|
+|CanObstruct|Boolean|Sets whether this window is considered for obstruction of other windows and their controls. The default value is true.|
+
+### EndWindow
+This function must be called after a BeginWindow and associated widget calls. If the user fails to call this, an assertion will be thrown to alert the user.
+
+### GetWindowPosition
+Retrieves the active window's position.
+
+|Return|Description|
+|---|---|
+|Number, Number|The X and Y position of the active window.|
+
+### GetWindowSize
+Retrieves the active window's size.
+
+|Return|Description|
+|---|---|
+|Number, Number|The width and height of the active window.|
+
+### GetWindowContentSize
+Retrieves the active window's content size.
+
+|Return|Description|
+|---|---|
+|Number, Number|The width and height of the active window content.|

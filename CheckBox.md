@@ -1,8 +1,9 @@
 ##### Table of Contents
-* [Check Box](#Check-Box)
-* [Options](#Options)
+* [Overview](#Overview)
+* [API](#API)
+	* [CheckBox](#CheckBox)
 
-## Check Box
+## Overview
 Check boxes are controls that will display an empty box with an optional label. The function will return true if the user has clicked on the box. The code is then responsible for updating the checked flag to be passed back into the function. Below is an example usage of this control.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
@@ -16,10 +17,23 @@ Slab.EndWindow()
 
 [[Images/CheckBox/CheckBox_Basic.gif]]
 
-## Options
-Below is a possible list of options that can be passed into the check box.
+## API
+Below is a list of functions associated with the Check Box API.
+
+### CheckBox
+Renders a check box with a label. The check box when enabled will render an 'X'.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Enabled|Boolean|Will render an 'X' within the box if true. Will be an empty box otherwise.|
+|Label|String|The label to display after the check box.|
+|Options|Table|List of options for how this check box will behave.|
 
 |Option|Type|Description|
 |:---:|---|---|
 |Tooltip|String|Text to be displayed if the user hovers over the check box.|
 |Id|String|An optional Id that can be supplied by the user. By default, the Id will be the label.|
+
+|Return|Description|
+|---|---|
+|Boolean|Returns true if the user clicks within the check box.|

@@ -1,4 +1,11 @@
-Buttons are simple controls which respond to a user's left mouse click. They are simple to add to a window and respond to a click.
+##### Table of Contents
+* [Overview](#Overview)
+* [API](#API)
+	* [Button](#Button)
+
+## Overview
+
+Buttons are simple controls which respond to a user's left mouse click. Buttons will simply return true when they are clicked.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
 
@@ -15,9 +22,22 @@ Slab.EndWindow()
 
 [[Images/Button/Button_Window.gif]]
 
-There are some options that allow the user to control aspects of the button.
+## API
+Below is a list of functions associated with the Button API.
+
+### Button
+Adds a button to the active window.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Label|String|The label to display on the button.|
+|Options|Table|List of options for how this button will behave.|
 
 |Option|Type|Description|
 |:---:|---|---|
 |Tooltip|String|The tooltip to display when the user hovers over this button.|
 |AlignRight|Boolean|Flag to push this button to the right side of the window.|
+
+|Return|Description|
+|---|---|
+|Boolean|Returns true if the user clicks on this button.|

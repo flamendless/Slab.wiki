@@ -1,8 +1,9 @@
 ##### Table of Contents
-* [Image](#Image)
-* [Options](#Options)
+* [Overview](#Overview)
+* [API](#API)
+	* [Image](#Image)
 
-## Image
+## Overview
 Images can be drawn within windows and react to user interaction. A path to an image can be specified through the options of the Image function. If this is done, Slab will manage the image resource and will use the path as a key to the resource.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
@@ -80,8 +81,16 @@ Slab.SameLine({CenterY = true})
 Slab.Text(V.Name)
 ```
 
-## Options
-There are a few options which can be configured to change the behavior of the Image control.
+## API
+Below is a list of functions associated with the Image API.
+
+### Image
+Draws an image at the current cursor position. The Id uniquely identifies this image to manage behaviors with this image. An image can be supplied through the options or a path can be specified which Slab will manage the loading and storing of the image reference.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Id|String|A string uniquely identifying this image within the context of the current window.|
+|Options|Table|List of options controlling how the image should be drawn.|
 
 |Option|Type|Description|
 |:---:|---|---|
@@ -98,3 +107,7 @@ There are a few options which can be configured to change the behavior of the Im
 |SubY|Number|The Y-coordinate used inside the given image.|
 |SubW|Number|The width used inside the given image.|
 |SubH|Number|The height used insided the given image.|
+
+|Return|Description|
+|---|---|
+|Boolean|Returns true if the mouse is hovering over the image or clicking on the image based on ReturnOnHover or ReturnOnClick options.|

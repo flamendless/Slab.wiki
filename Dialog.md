@@ -1,5 +1,5 @@
 ##### Table of Contents
-* [Dialog](#Dialog)
+* [Overview](#Overview)
 * [API](#API)
 	* [OpenDialog](#OpenDialog)
 	* [BeginDialog](#BeginDialog)
@@ -8,7 +8,7 @@
 	* [MessageBox](#MessageBox)
 	* [FileDialog](#FileDialog)
 
-## Dialog
+## Overview
 
 [[Images/Dialog/Dialog_OpenFile.gif]]
 

@@ -1,12 +1,11 @@
 ##### Table of Contents
-* [Cursor](#Cursor)
+* [Overview](#Overview)
 * [SameLine](#SameLine)
 	* [NewLine](#NewLine)
 	* [SameLine](#SameLine)
 	* [SetCursorPos](#SetCursorPos)
 
-## Cursor
-
+## Overview
 Slab offers a way to manage the drawing of controls through the cursor. Whenever a control is used, the cursor is automatically advanced based on the size of the control. By default, cursors are advanced vertically downward based on the control's height. However, functions are provided to move the cursor back up to the previous line or create an empty line to advance the cursor downward.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})

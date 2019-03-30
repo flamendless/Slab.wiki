@@ -1,5 +1,5 @@
 ##### Table of Contents
-* [List Box](#List-Box)
+* [Overview](#Overview)
 * [API](#API)
 	* [BeginListBox](#BeginListBox)
 	* [EndListBox](#EndListBox)
@@ -7,7 +7,7 @@
 	* [IsListBoxItemClicked](#IsListBoxItemClicked)
 	* [EndListBoxItem](#EndListBoxItem)
 
-## List Box
+## Overview
 
 A list box is a scrollable region that contains a list of elements that a user can interact with. The API is flexible so that each element in the list can be rendered in any way desired. Below are a few examples on different ways a list box can be used.
 

@@ -1,3 +1,7 @@
+##### Table of Contents
+* [Overview](#Overview)
+
+## Overview
 Slab offers tool tips to be rendered over controls when specified. Not all controls are currently supported, by below will have an example with all controls that are supported.
 ```lua
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
