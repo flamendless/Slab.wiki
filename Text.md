@@ -3,6 +3,9 @@
 	* [Text Selectable](#Text-Selectable)
 	* [Text Formatted](#Text-Formatted)
 * [API](#API)
+	* [Text](#Text)
+	* [TextSelectable](#TextSelectable)
+	* [Textf](#Textf)
 
 ## Overview
 Text controls displays text on the current window. Slab currently offers three ways to control the text. Examples of each can be found below.
