@@ -1,6 +1,6 @@
 ##### Table of Contents
 * [Overview](#Overview)
-* [SameLine](#SameLine)
+* [API](#API)
 	* [NewLine](#NewLine)
 	* [SameLine](#SameLine)
 	* [SetCursorPos](#SetCursorPos)
