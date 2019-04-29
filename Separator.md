@@ -39,3 +39,12 @@ Below is a list of functions associated with the Separator API.
 
 ### Separator
 This functions renders a separator line in the window.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Option|Table|List of options for how this separator will be drawn.|
+
+|Option|Type|Description|
+|:---:|---|---|
+|IncludeBorders|Boolean|Whether to extend the separator to include the window borders. This is false by default.|
+|H|Number|The height of the separator. This doesn't change the line thickness, rather, specifies the cursor advancement in the Y direction.|
