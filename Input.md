@@ -79,6 +79,7 @@ This function will render an input box for a user to input text in. This widget 
 |H|Number|The height of the input box. By default, will be the height of the current font.|
 |ReadOnly|Boolean|Whether this input field can be editable or not.|
 |Align|String|Aligns the text within the input box. Options are:<br>left: Aligns the text to the left. This will be set when this Input is focused.<br>center: Aligns the text in the center. This is the default for when the text is not focused.|
+|Rounding|Number|Amount of rounding to apply to the corners of the input box.|
 
 |Return|Description|
 |---|---|

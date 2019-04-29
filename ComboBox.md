@@ -43,6 +43,7 @@ This function renders a non-editable input field with a drop down arrow. When th
 |Tooltip|String|Text that is rendered when the user hovers over this combo box.|
 |Selected|String|Text that is displayed in the non-editable input box for this combo box.|
 |W|Number|The width of the combo box. The default value is 150.0.|
+|Rounding|Number|Amount of rounding to apply to the corners of the combo box.|
 
 |Return|Description|
 |---|---|

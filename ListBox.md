@@ -52,6 +52,7 @@ Begins the process of creating a list box. If this function is called, EndListBo
 |W|Number|The width of the list box. If nil, then the width of the window is used.|
 |H|Number|The height of the list box. If nil, a default value of 150 is used. If H is 0, then the list box will stretch to the height of the window.|
 |Clear|Boolean|Clears out the items in the list. It is recommended to only call this if the list items has changed and should not be set to true on every frame.|
+|Rounding|Number|Amount of rounding to apply to the corners of the list box.|
 
 ### EndListBox
 Ends the list box container. Will close off the region and properly adjust the cursor.
