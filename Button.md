@@ -32,6 +32,11 @@ Adds a button to the active window.
 |:---:|---|---|
 |Label|String|The label to display on the button.|
 |Options|Table|List of options for how this button will behave.|
+|ExpandW|Boolean|Expands the button to fit the contents of the window.|
+|Rounding|Number|Amount of rounding to apply to the corners of the button.|
+|Invisible|Boolean|Don't render the button, but keep the behavior.|
+|W|Number|Override the width of the button.|
+|H|Number|Override the height of the button.|
 
 |Option|Type|Description|
 |:---:|---|---|
