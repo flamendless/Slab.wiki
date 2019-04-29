@@ -50,3 +50,4 @@ Below will be links to documentation for specific controls and functions availab
 * [Tooltip](Tooltip)
 * [ListBox](ListBox)
 * [Dialog](Dialog)
+* [Color Picker](ColorPicker)
