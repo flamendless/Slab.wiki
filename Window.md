@@ -1,11 +1,15 @@
 ##### Table of Contents
 * [Overview](#Overview)
+	* [Columns](#Columns)
 * [API](#API)
 	* [BeginWindow](#BeginWindow)
 	* [EndWindow](#EndWindow)
 	* [GetWindowPosition](#GetWindowPosition)
 	* [GetWindowSize](#GetWindowSize)
 	* [GetWindowContentSize](#GetWindowContentSize)
+	* [GetWindowActiveSize](#GetWindowActiveSize)
+	* [BeginColumn](#BeginColumn)
+	* [EndColumn](#EndColumn)
 
 ## Overview
 Creating windows are required to render any controls. Below is an example of creating a simple window with a title bar.
@@ -51,6 +55,53 @@ Slab.EndWindow()
 
 [[Images/Windows/Window_SizerFilter.gif]]
 
+### Columns
+Windows support the ability to divide controls into columns. This is done by passing in the number of columns requested into BeginWindow and then wrap the controls in the BeginColumn/EndColumn API calls.
+```lua
+Slab.BeginWindow('Columns', {Title = "Columns", Columns = 2})
+
+Slab.BeginColumn(1)
+Slab.Text("Column 1", {CenterX = true})
+Slab.Separator()
+Slab.Text("Hello", {CenterX = true})
+Slab.EndColumn()
+
+Slab.BeginColumn(2)
+Slab.Text("Column 2", {CenterX = true})
+Slab.Separator()
+Slab.Text("World", {CenterX = true})
+Slab.EndColumn()
+
+Slab.EndWindow()
+```
+
+[[Images/Windows/Window_Columns.png]]
+
+Columns will also begin at the current cursor position. Controls can be added before the first BeginColumn call and can be added after the last EndColumn call.
+```lua
+Slab.BeginWindow('Columns', {Title = "Columns", Columns = 2})
+
+Slab.Button("Top", {ExpandW = true})
+
+Slab.BeginColumn(1)
+Slab.Text("Column 1", {CenterX = true})
+Slab.Separator()
+Slab.Text("Hello", {CenterX = true})
+Slab.EndColumn()
+
+Slab.BeginColumn(2)
+Slab.Text("Column 2", {CenterX = true})
+Slab.Separator()
+Slab.Text("World", {CenterX = true})
+Slab.EndColumn()
+
+Slab.Button("Bottom", {ExpandW = true})
+
+Slab.EndWindow()
+```
+
+[[Images/Windows/Window_Columns_Position.png]]
+
 ## API
 Below is a list of functions associated with the Window API.
 
@@ -89,6 +140,8 @@ This function begins the process of drawing widgets to a window. This function m
 |ResetLayout|Boolean|Will reset the position, size, and content. Short hand for the above 3 flags.|
 |SizerFilter|Table|Specifies what sizers are enabled for the window. If nothing is specified, all sizers are available. The values can be: NW, NE, SW, SE, N, S, E, W|
 |CanObstruct|Boolean|Sets whether this window is considered for obstruction of other windows and their controls. The default value is true.|
+|Rounding|Number|Amount of rounding to apply to the corners of the window.|
+|Columns|Number|The number of columns for this window. Must be larger than 1 for columns to work properly.|
 
 ### EndWindow
 This function must be called after a BeginWindow and associated widget calls. If the user fails to call this, an assertion will be thrown to alert the user.
@@ -113,3 +166,20 @@ Retrieves the active window's content size.
 |Return|Description|
 |---|---|
 |Number, Number|The width and height of the active window content.|
+
+### GetWindowActiveSize
+Retrieves the active window's active size minus the borders. This could be the size of the window or the size of the current column.
+
+|Return|Description|
+|---|---|
+|Number, Number|The width and height of the window's active bounds.|
+
+### BeginColumn
+The start of a column. EndColumn must be called after a call to BeginColumn and all controls have been rendered.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Index|Number|The index to the column to add controls to. This must be a valid column between 1 and the max column index defined by the Columns option in BeginWindow.|
+
+### EndColumn
+The end of a column. Must be called after a BeginColumn call.
