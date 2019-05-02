@@ -18,7 +18,7 @@ Slab.Properties(Properties)
 Slab.EndWindow()
 ```
 
-[[Images/Properties/Properties_Basic.gif]]
+[[Images/Properties/Properties_Basic.png]]
 
 In version 0.1.0, this function will only do a shallow traversal over the table. There are plans to do a deep traversal through the table with properties put under a proper tree structure for display.
 
