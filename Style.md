@@ -26,6 +26,7 @@ The current styles can be found in the Style module. The table below lists the c
 |RadioButtonSelectedColor|Table|The color of the fill for radio buttons.|
 |ButtonHoveredColor|Table|The hovered color of all buttons.|
 |ButtonPressedColor|Table|The color of the button while the user is pressing the mouse button on a hovered button.|
+|ButtonDisabledTextColor|Table|The color of the text for this button if it is disabled.|
 |CheckBoxSelectedColor|Table|The color of the cross within an enabled check box.|
 |TextColor|Table|The color of all text.|
 |TextHoverBgColor|Table|The background color of a hovered text control if enabled.|
