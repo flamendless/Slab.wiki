@@ -80,7 +80,7 @@ ScrollBarRounding = 2.0
 ```
 
 ### Style Editor
-The style editor can be accessed through the SlabDebug module. This allows the user to modify each setting in the Style table and save those changes to the current style. New styles can also be created and styles defined in the non-standard directory can be loaded as well.
+The style editor can be accessed through the SlabDebug module. This allows the user to modify each setting in the Style table and save those changes to the current style. New styles can also be created and styles defined in the non-standard directory can be loaded as well. Currently, all default styles loaded from the Slab/Internal/Resources/Styles path cannot be saved due to restrictions with packaged builds. Styles loaded from other directories can be loaded/saved.
 ```lua
 local SlabDebug = require 'Slab.SlabDebug'
 
