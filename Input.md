@@ -3,6 +3,7 @@
 * [API](#API)
 	* [Input](#Input)
 	* [GetInputText](#GetInputText)
+	* [GetInputNumber](#GetInputNumber)
 
 ## Overview
 The input control allows the user to enter in text into an input box. This control is similar to input boxes found in other applications. These controls can be configured to return true upon every text entered or only when the user presses the 'Return' key. Below are some examples of how this control can be used.
@@ -91,3 +92,10 @@ Retrieves the text entered into the focused input box. Refer to the documentatio
 |Return|Description|
 |---|---|
 |String|Returns the text entered into the focused input box.|
+
+### GetInputNumber
+Retrieves the text entered into the focused input box and attempts to conver the text into a number. Will always return a valid number.
+
+|Return|Description|
+|---|---|
+|Number|Returns the text entered into the focused input box as a number.|
