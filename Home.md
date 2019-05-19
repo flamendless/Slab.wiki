@@ -36,7 +36,7 @@ end
 ## Documentation
 Below will be links to documentation for specific controls and functions available in Slab. Refer to these pages for more in-depth information about each control.
 * [Window](Window)
-* [Menus](Menu)
+* [Menus](Menus)
 * [Separator](Separator)
 * [Button](Button)
 * [Text](Text)
