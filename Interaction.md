@@ -10,6 +10,11 @@
 	* [GetMouseDelta](#GetMouseDelta)
 	* [IsControlHovered](#IsControlHovered)
 	* [IsControlClicked](#IsControlClicked)
+	* [IsVoidHovered](#IsVoidHovered)
+	* [IsVoidClicked](#IsVoidClicked)
+	* [IsKeyDown](#IsKeyDown)
+	* [IsKeyPressed](#IsKeyPressed)
+	* [IsKeyReleased](#IsKeyReleased)
 
 ## Overview
 Slab offers functions to query the user's input on a given frame. There are also functions to query for input on the most recently declared control. This can allow the implementation to use custom logic for controls to create custom behaviors.
@@ -117,6 +122,24 @@ Checks to see if the previous control is hovered and clicked.
 |Return|Description|
 |---|---|
 |Boolean|True if the previous control is hovered and clicked. False otherwise.|
+
+### IsVoidHovered
+Checks to see if any non-Slab area of the viewport is hovered.
+
+|Return|Description|
+|---|---|
+|Boolean|True if any non-Slab area of the viewport is hovered. False otherwise.|
+
+### IsVoidClicked
+Checks to see if any non-Slab area of the viewport is clicked.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Button|Number|The button to check for. The valid numbers are: 1 - Left, 2 - Right, 3 - Middle.|
+
+|Return|Description|
+|---|---|
+|Boolean|True if any non-Slab area of the viewport is clicked. False otherwise.|
 
 ### IsKeyDown
 Checks to see if a specific key is held down. The key should be one of the love defined KeyConstant which the list can be found [here](https://love2d.org/wiki/KeyConstant).
