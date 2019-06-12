@@ -1,5 +1,6 @@
 ##### Table of Contents
 * [Overview](#Overview)
+* [MultiLine](#MultiLine)
 * [API](#API)
 	* [Input](#Input)
 	* [GetInputText](#GetInputText)
@@ -55,6 +56,17 @@ Slab.EndWindow()
 ```
 
 [[Images/Input/Input_Numbers.gif]]
+
+UTF8 characters are also supported within the control as well.
+
+[[Images/Input/Input_UTF8.png]]
+
+## MultiLine
+The input control has the ability to support multiple line editing similar to a standard text editor. Most key controls that are supported in text editors are supported in the input control. Contents of a file can be loaded and directly manipulated in the control.
+
+[[Images/Input/Input_MultiLine.gif]]
+
+[[Images/Input/Input_MultiLine_File.gif]]
 
 ## API
 Below is a list of functions associated with the Input API.
