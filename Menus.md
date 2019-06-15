@@ -17,7 +17,7 @@
     * [MenuItemChecked](#MenuItemChecked)
 
 ## Overview
-Menus are windows that allow users to make a selection from a list of items. Below are descriptions of the various menus and their
+Menus are windows that allow users to make a selection from a list of items. Below are descriptions of the various menus and how they can be utilized.
 
 ### Main Menu Bar
 This section describes the usage of the main menu bar. The main menu bar is rendered at the top of the window with menu items being added from left to right. When a menu item is clicked, a context menu is opened below the selected item. Creating the main menu bar can open anywhere in the code after the Slab.Update call. These functions should not be called within a BeginWindow/EndWindow call.
