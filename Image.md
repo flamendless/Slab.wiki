@@ -37,7 +37,8 @@ Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
 
 local PowerColor = PowerButton and {1.0, 0.0, 0.0, 1.0} or {1.0, 1.0, 1.0, 1.0}
 
-if Slab.Image('MyImage', {Image = Power, Color = PowerColor, ReturnOnClick = true}) then
+Slab.Image('MyImage', {Image = Power, Color = PowerColor, ReturnOnClick = true})
+if Slab.IsControlClicked() then
 	PowerButton = not PowerButton
 end
 
@@ -52,11 +53,8 @@ Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
 
 local PowerColor = PowerButton and {1.0, 0.0, 0.0, 1.0} or {1.0, 1.0, 1.0, 1.0}
 
-if Slab.Image('MyImage', {Image = Power, Color = PowerColor, ReturnOnHover = true}) then
-	PowerButton = true
-else
-	PowerButton = false
-end
+Slab.Image('MyImage', {Image = Power, Color = PowerColor})
+PowerButton = Slab.IsControlHovered()
 
 Slab.EndWindow()
 ```
@@ -101,15 +99,9 @@ Draws an image at the current cursor position. The Id uniquely identifies this i
 |ScaleX|Number|The scale value to apply to the X axis.|
 |ScaleY|Number|The scale value to apply to the Y axis.|
 |Color|Table|The color to use when rendering this image.|
-|ReturnOnHover|Boolean|Returns true when the mouse is hovered over the image.|
-|ReturnOnClick|Boolean|Returns true when the mouse is released over the image.|
 |SubX|Number|The X-coordinate used inside the given image.|
 |SubY|Number|The Y-coordinate used inside the given image.|
 |SubW|Number|The width used inside the given image.|
 |SubH|Number|The height used insided the given image.|
 |WrapX|String|The horizontal wrapping mode for this image. The available options are 'clamp', 'repeat', 'mirroredrepeat', and 'clampzero'. For more information refer to the Love2D documentation on wrap modes [here](https://love2d.org/wiki/WrapMode).|
 |WrapY|String|The vertical wrapping mode for this image. The available options are 'clamp', 'repeat', 'mirroredrepeat', and 'clampzero'. For more information refer to the Love2D documentation on wrap modes [here](https://love2d.org/wiki/WrapMode).|
-
-|Return|Description|
-|---|---|
-|Boolean|Returns true if the mouse is hovering over the image or clicking on the image based on ReturnOnHover or ReturnOnClick options.|

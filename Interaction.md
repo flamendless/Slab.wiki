@@ -7,9 +7,11 @@
 	* [IsMouseDoubleClicked](#IsMouseDoubleClicked)
 	* [IsMouseDragging](#IsMouseDragging)
 	* [GetMousePosition](#GetMousePosition)
+	* [GetMousePositionWindow](#GetMousePositionWindow)
 	* [GetMouseDelta](#GetMouseDelta)
 	* [IsControlHovered](#IsControlHovered)
 	* [IsControlClicked](#IsControlClicked)
+	* [GetControlSize](#GetControlSize)
 	* [IsVoidHovered](#IsVoidHovered)
 	* [IsVoidClicked](#IsVoidClicked)
 	* [IsKeyDown](#IsKeyDown)
@@ -98,6 +100,13 @@ Retrieves the current mouse position in the viewport.
 |---|---|
 |Number, Number|The X and Y coordinates of the mouse position.|
 
+### GetMousePositionWindow
+Retrieves the current mouse position within the current window. This position will include any transformations added to the window such as scrolling.
+
+|Return|Description|
+|---|---|
+|Number, Number|The X and Y coordinates of the mouse position within the window.|
+
 ### GetMouseDelta
 Retrieves the change in mouse coordinates from the last frame.
 
@@ -122,6 +131,13 @@ Checks to see if the previous control is hovered and clicked.
 |Return|Description|
 |---|---|
 |Boolean|True if the previous control is hovered and clicked. False otherwise.|
+
+### GetControlSize
+Retrieves the last declared control's size.
+
+|Return|Description|
+|---|---|
+|Number, Number|The width and height of the last control declared.|
 
 ### IsVoidHovered
 Checks to see if any non-Slab area of the viewport is hovered.
