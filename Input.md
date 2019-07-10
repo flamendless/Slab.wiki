@@ -73,6 +73,10 @@ The input control has the ability to support multiple line editing similar to a 
 
 [[Images/Input/Input_MultiLine_File.gif]]
 
+The control also has an option to highlight words with a specific color through the Highlight option. This feature can be used to mimic syntax highlighting found in many text editors for various programming languages.
+
+[[Images/Input/Input_MultiLine_Highlight.png]]
+
 ## API
 Below is a list of functions associated with the Input API.
 
