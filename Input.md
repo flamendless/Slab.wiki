@@ -77,6 +77,8 @@ The control also has an option to highlight words with a specific color through 
 
 [[Images/Input/Input_MultiLine_Highlight.png]]
 
+[[Images/Input/Input_MultiLine_Highlight_Editor.png]]
+
 ## API
 Below is a list of functions associated with the Input API.
 
