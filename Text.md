@@ -6,6 +6,7 @@
 	* [Text](#Text)
 	* [TextSelectable](#TextSelectable)
 	* [Textf](#Textf)
+	* [GetTextSize](#GetTextSize)
 
 ## Overview
 Text controls displays text on the current window. Slab currently offers three ways to control the text. Examples of each can be found below.
@@ -108,3 +109,14 @@ Adds formatted text to the active window. This text will wrap to fit within the 
 |Color|Table|The color to render the text.|
 |W|Number|The width to restrict the text to. If this option is not specified, then the window width is used.|
 |Align|String|The alignment to use for this text. For more information, refer to the love documentation at https://love2d.org/wiki/AlignMode. Below are the available options:<br>center: Align text center.<br>left: Align text left.<br>right: Align text right.<br>justify: Align text both left and right.|
+
+### GetTextSize
+Retrieves the width and height of the given text. The result is based on the current font.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Label|String|The string to retrieve the size for.|
+
+|Return|Description|
+|---|---|
+|Number, Number|The width and height of the given text.|

@@ -5,6 +5,11 @@
 	* [Input](#Input)
 	* [GetInputText](#GetInputText)
 	* [GetInputNumber](#GetInputNumber)
+	* [GetInputCursorPos](#GetInputCursorPos)
+	* [IsInputFocused](#IsInputFocused)
+	* [SetInputFocus](#SetInputFocus)
+	* [SetInputCursorPos](#SetInputCursorPos)
+	* [SetInputCursorPosLine](#SetInputCursorPosLine)
 
 ## Overview
 The input control allows the user to enter in text into an input box. This control is similar to input boxes found in other applications. These controls can be configured to return true upon every text entered or only when the user presses the 'Return' key. Below are some examples of how this control can be used.
@@ -84,6 +89,7 @@ This function will render an input box for a user to input text in. This widget 
 |Tooltip|String|Text to be displayed if the user hovers over the Input box.|
 |ReturnOnText|Boolean|Will cause this function to return true whenever the user has input a new character into the Input box. This is true by default.|
 |Text|String|The text to be supplied to the input box. It is recommended to use this option when ReturnOnText is true.|
+|TextColor|Table|The color to use for the text. The default color is the color used for text, but there is also a default multiline text color defined in the Style.|
 |BgColor|Table|The background color for the input box.|
 |SelectColor|Table|The color used when the user is selecting text within the input box.|
 |SelectOnFocus|Boolean|When this input box is focused by the user, the text contents within the input will be selected. This is true by default.|
@@ -97,6 +103,7 @@ This function will render an input box for a user to input text in. This widget 
 |MaxNumber|Number|The maximum value that can be entered into this input box. Only valid when NumbersOnly is true.|
 |MultiLine|Boolean|Determines whether this input control should support multiple lines. If this is true, then the SelectOnFocus flag will be false. The given text will also be sanitized to remove controls characters such as '\r'. Also, the text will be left aligned.|
 |MultiLineW|Number|The width for which the lines of text should be wrapped at.|
+|Highlight|Table|A list of key-values that define what words to highlight what color. Strings should be used for the word to highlight and the value should be a table defining the color.|
 
 |Return|Description|
 |---|---|
@@ -115,3 +122,43 @@ Retrieves the text entered into the focused input box and attempts to conver the
 |Return|Description|
 |---|---|
 |Number|Returns the text entered into the focused input box as a number.|
+
+### GetInputCursorPos
+Retrieves the position of the input cursor for the focused input control. There are three values that are returned. The first one is the absolute position of the cursor with regards to the text for the control. The second is the column position of the cursor on the current line. The final value is the line number. The column will match the absolute position if the input control is not multi line.
+
+|Return|Description|
+|---|---|
+|Number, Number, Number|The absolute position of the cursor, the column position of the cursor on the current line, and the line number of the cursor. These values will all be zero if no input control is focused.|
+
+### IsInputFocused
+Returns whether the input control with the given Id is focused or not.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Id|String|The Id of the input control to check.|
+
+|Return|Description|
+|---|---|
+|Boolean|True if the input control with the given Id is focused. False otherwise.|
+
+### SetInputFocus
+Sets the focus of the input control to the control with the given Id. The focus is set at the beginning of the next frame to avoid any input events from the current frame.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Id|String|The Id of the input control to focus.|
+
+### SetInputCursorPos
+Sets the absolute text position in bytes of the focused input control. This value is applied on the next frame. This function can be combined with the SetInputFocus function to modify the cursor positioning of the desired input control. Note that the input control supports UTF8 characters so if the desired position is not a valid character, the position will be altered to find the next closest valid character.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Pos|Number|The absolute position in bytes of the text of the focused input control.|
+
+### SetInputCursorPosLine
+Sets the column and line number of the focused input control. These values are applied on the next frame. This function behaves the same as SetInputCursorPos, but allows for setting the cursor by column and line.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Column|Number|The text position in bytes of the current line.|
+|Line|Number|The line number to set.|
