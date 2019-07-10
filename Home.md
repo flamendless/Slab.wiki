@@ -1,6 +1,7 @@
 ##### Table of Contents
 * [Slab](#Slab)
 * [Integration](#Integration)
+* [Slab Test](#Slab-Test)
 * [Documentation](#Documentation)
 
 # Slab
@@ -32,6 +33,11 @@ function love.draw()
 end
 ```
 [[Images/Slab_HelloWorld.png]]
+
+## Slab Test
+This is a module that can be used as a reference point for information on controls and how they can be implemented.
+
+[[Images/SlabTest/SlabTest_Example.png]]
 
 ## Documentation
 Below will be links to documentation for specific controls and functions available in Slab. Refer to these pages for more in-depth information about each control.
