@@ -61,3 +61,4 @@ Below will be links to documentation for specific controls and functions availab
 * [Style](Style)
 * [SlabDebug](SlabDebug)
 * [Shape](Shape)
+* [Stats](Stats)
