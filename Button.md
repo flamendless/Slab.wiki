@@ -50,17 +50,15 @@ Adds a button to the active window.
 |:---:|---|---|
 |Label|String|The label to display on the button.|
 |Options|Table|List of options for how this button will behave.|
-|ExpandW|Boolean|Expands the button to fit the contents of the window.|
+
+|Option|Type|Description|
+|:---:|---|---|
+|Tooltip|String|The tooltip to display when the user hovers over this button.|
 |Rounding|Number|Amount of rounding to apply to the corners of the button.|
 |Invisible|Boolean|Don't render the button, but keep the behavior.|
 |W|Number|Override the width of the button.|
 |H|Number|Override the height of the button.|
 |Disabled|Boolean|If true, the button is not interactable by the user.|
-
-|Option|Type|Description|
-|:---:|---|---|
-|Tooltip|String|The tooltip to display when the user hovers over this button.|
-|AlignRight|Boolean|Flag to push this button to the right side of the window.|
 
 |Return|Description|
 |---|---|
