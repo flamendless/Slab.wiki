@@ -34,6 +34,7 @@ Renders a check box with a label. The check box when enabled will render an 'X'.
 |Tooltip|String|Text to be displayed if the user hovers over the check box.|
 |Id|String|An optional Id that can be supplied by the user. By default, the Id will be the label.|
 |Rounding|Number|Amount of rounding to apply to the corners of the check box.|
+|Size|Number|The uniform size of the box. The default value is 16.|
 
 |Return|Description|
 |---|---|
