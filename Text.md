@@ -7,6 +7,8 @@
 	* [TextSelectable](#TextSelectable)
 	* [Textf](#Textf)
 	* [GetTextSize](#GetTextSize)
+	* [GetTextWidth](#GetTextWidth)
+	* [GetTextHeight](#GetTextHeight)
 
 ## Overview
 Text controls displays text on the current window. Slab currently offers three ways to control the text. Examples of each can be found below.
@@ -120,3 +122,21 @@ Retrieves the width and height of the given text. The result is based on the cur
 |Return|Description|
 |---|---|
 |Number, Number|The width and height of the given text.|
+
+### GetTextWidth
+Retrieves the width of the given text. The result is based on the current font.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Label|String|The string to retrieve the width for.|
+
+|Return|Description|
+|---|---|
+|Number|The width of the given text.|
+
+### GetTextHeight
+Retrieves the height of the current font.
+
+|Return|Description|
+|---|---|
+|Number|The height of the current font.|
