@@ -1,5 +1,8 @@
 ##### Table of Contents
 * [Overview](#Overview)
+	* [Alignment](#Alignment)
+	* [Expand](#Expand)
+	* [Columns](#Columns)
 * [API](#API)
 	* [BeginLayout](#BeginLayout)
 	* [EndLayout](#EndLayout)
@@ -8,6 +11,21 @@
 
 ## Overview
 The layout API allows for controls to be grouped together and aligned to a specific position based on the window. These controls can be aligned to the left, the center, or the right part of a window horizontally. They can also be aligned to the top, the center, or the bottom vertically in a window. Multiple controls can be declared on the same line and the API will properly align on the controls on the same line.
+
+### Alignment
+Controls can be aligned relative to the window through the AlignX, AlignY, and AlignRowY options.
+
+[[Images/Layout/Layout_Align.gif]]
+
+### Expand
+Controls can also be expanded in the width and height. Only controls that can have their size modified through the API will be affected by these options. The controls that will be affected are buttons, combo boxes (only the width), input controls, and list boxes. Non-expandable controls such as text can be mixed in with the controls and the size of the controls will be adjusted accordingly.
+
+[[Images/Layout/Layout_Expand.gif]]
+
+### Columns
+Controls can be layed out in columns. The 'Columns' option is a number that tells the layout how many columns to allocate for positioning the controls. The 'SetLayoutColumn' function sets the current active column and all controls will be placed within the bounds of that column.
+
+[[Images/Layout/Layout_Columns.png]]
 
 ## API
 Below is a list of functions associated with the Layout API.
