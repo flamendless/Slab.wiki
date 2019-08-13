@@ -25,7 +25,7 @@ Controls can also be expanded in the width and height. Only controls that can ha
 ### Columns
 Controls can be layed out in columns. The 'Columns' option is a number that tells the layout how many columns to allocate for positioning the controls. The 'SetLayoutColumn' function sets the current active column and all controls will be placed within the bounds of that column.
 
-[[Images/Layout/Layout_Columns.png]]
+[[Images/Layout/Layout_Columns.PNG]]
 
 ## API
 Below is a list of functions associated with the Layout API.
