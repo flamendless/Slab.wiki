@@ -10,7 +10,7 @@
 	* [GetLayoutSize](#GetLayoutSize)
 
 ## Overview
-The layout API allows for controls to be grouped together and aligned to a specific position based on the window. These controls can be aligned to the left, the center, or the right part of a window horizontally. They can also be aligned to the top, the center, or the bottom vertically in a window. Multiple controls can be declared on the same line and the API will properly align on the controls on the same line.
+The layout API allows for controls to be grouped together and aligned to a specific position based on the window. These controls can be aligned to the left, the center, or the right part of a window horizontally. They can also be aligned to the top, the center, or the bottom vertically in a window. Multiple controls can be declared on the same line and the API will properly align the controls on the same line.
 
 ### Alignment
 Controls can be aligned relative to the window through the AlignX, AlignY, and AlignRowY options.
