@@ -3,6 +3,10 @@
 	* [File Format](#File-Format)
 	* [Style Editor](#Style-Editor)
 * [API](#API)
+	* [GetStyle](#GetStyle)
+	* [PushFont](#PushFont)
+	* [PopFont](#PopFont)
+* [Style API](#Style-API)
 	* [LoadStyle](#LoadStyle)
 	* [SetStyle](#SetStyle)
 	* [GetStyleNames](#GetStyleNames)
@@ -92,6 +96,26 @@ end
 [[Images/SlabDebug/SlabDebug_StyleEditor.gif]]
 
 ## API
+Below is a list of functions associated with the Style API accessed through the Slab API.
+
+### GetStyle
+Retrieve the style table associated with the current instance of Slab. This will allow the user to add custom styling to their controls.
+
+|Return|Description|
+|---|---|
+|Table|The style table.|
+
+### PushFont
+Pushes a Love font object onto the font stack. All text rendering will use this font until PopFont is called.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Font|Object|The Love font object to use.|
+
+### PopFont
+Pops the last font from the stack.
+
+## Style API
 Below is a list of functions associated with the Style API that is important to the end user. These functions can be accessed through the API table in the Style table.
 ```lua
 local Style = Slab.GetStyle()
