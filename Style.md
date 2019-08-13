@@ -2,6 +2,7 @@
 * [Overview](#Overview)
 	* [File Format](#File-Format)
 	* [Style Editor](#Style-Editor)
+	* [Fonts](#Fonts)
 * [API](#API)
 	* [GetStyle](#GetStyle)
 	* [PushFont](#PushFont)
@@ -94,6 +95,11 @@ end
 ```
 
 [[Images/SlabDebug/SlabDebug_StyleEditor.gif]]
+
+### Fonts
+Fonts can be pushed to a stack to alter the rendering of any text. All controls will use this pushed font until the font is popped from the stack, using the last pushed font or the default font. Below is an example of font being pushed to the stack to render a single text control and then being popped before the next text control.
+
+[[Images/SlabTest/SlabTest_Fonts.png]]
 
 ## API
 Below is a list of functions associated with the Style API accessed through the Slab API.
