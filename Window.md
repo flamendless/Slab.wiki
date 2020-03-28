@@ -7,6 +7,7 @@
 	* [GetWindowSize](#GetWindowSize)
 	* [GetWindowContentSize](#GetWindowContentSize)
 	* [GetWindowActiveSize](#GetWindowActiveSize)
+	* [IsWindowAppearing](#IsWindowAppearing)
 
 ## Overview
 Creating windows are required to render any controls. Below is an example of creating a simple window with a title bar.
@@ -122,3 +123,10 @@ Retrieves the active window's active size minus the borders. This could be the s
 |Return|Description|
 |---|---|
 |Number, Number|The width and height of the window's active bounds.|
+
+### IsWindowAppearing
+Is the current window appearing this frame. This will return true if BeginWindow has not been called for a window over 2 or more frames.
+
+|Return|Description|
+|---|---|
+|Boolean|True if the window is appearing this frame. False otherwise.|
