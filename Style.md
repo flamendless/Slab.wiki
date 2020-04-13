@@ -27,6 +27,8 @@ The current styles can be found in the Style module. The table below lists the c
 |SeparatorColor|Table|The color of the horizontal separator.|
 |WindowBackgroundColor|Table|The background color of all windows.|
 |WindowTitleFocusedColor|Table|The background color of all window title bars when they are focused.|
+|WindowCloseBgColor|The background color rendered behind the close button when the mouse is hovered.|
+|WindowCloseColor|The foreground color or the color of the cross primitive.|
 |ButtonColor|Table|The idle color of all buttons.|
 |RadioButtonSelectedColor|Table|The color of the fill for radio buttons.|
 |ButtonHoveredColor|Table|The hovered color of all buttons.|
@@ -60,6 +62,8 @@ ScrollBarHoveredColor = (0.8, 0.8, 0.8, 1.0)
 SeparatorColor = (0.5, 0.5, 0.5, 0.7)
 WindowBackgroundColor = (0.2, 0.2, 0.2, 1.0)
 WindowTitleFocusedColor = (0.26, 0.53, 0.96, 1.0)
+WindowCloseBgColor = (0.64, 0.64, 0.64, 1.0)
+WindowCloseColor = (0.0, 0.0, 0.0, 1.0)
 ButtonColor = (0.55, 0.55, 0.55, 1.0)
 RadioButtonSelectedColor = (0.2, 0.2, 0.2, 1.0)
 ButtonHoveredColor = (0.7, 0.7, 0.7, 1.0)

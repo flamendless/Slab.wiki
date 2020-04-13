@@ -92,6 +92,7 @@ This function begins the process of drawing widgets to a window. This function m
 |SizerFilter|Table|Specifies what sizers are enabled for the window. If nothing is specified, all sizers are available. The values can be: NW, NE, SW, SE, N, S, E, W|
 |CanObstruct|Boolean|Sets whether this window is considered for obstruction of other windows and their controls. The default value is true.|
 |Rounding|Number|Amount of rounding to apply to the corners of the window.|
+|IsOpen|Boolean|Determines if the window is open. If this value exists within the options, a close button will appear in the corner of the window and is updated when this button is pressed to reflect the new open state of this window.
 
 ### EndWindow
 This function must be called after a BeginWindow and associated widget calls. If the user fails to call this, an assertion will be thrown to alert the user.
