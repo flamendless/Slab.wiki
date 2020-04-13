@@ -63,3 +63,4 @@ Below will be links to documentation for specific controls and functions availab
 * [Shape](Shape)
 * [Stats](Stats)
 * [Layout](Layout)
+* [ScrollBar](ScrollBar)
