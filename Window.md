@@ -53,6 +53,10 @@ Slab.EndWindow()
 
 [[Images/Windows/Window_SizerFilter.gif]]
 
+Each window now has the option of displaying a close button. This is done by passing in the IsOpen option when calling BeginWindow. If this option is not present, the close button will not be displayed. This option is also updated if the user clicks on the button. The caller can check this value to see if the window has been closed.
+
+[[Images/Windows/Window_Close.gif]]
+
 ## API
 Below is a list of functions associated with the Window API.
 
