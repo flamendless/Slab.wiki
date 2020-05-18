@@ -4,6 +4,8 @@
 	* [NewLine](#NewLine)
 	* [SameLine](#SameLine)
 	* [SetCursorPos](#SetCursorPos)
+	* [Indent](#Indent)
+	* [Unindent](#Unindent)
 
 ## Overview
 Slab offers a way to manage the drawing of controls through the cursor. Whenever a control is used, the cursor is automatically advanced based on the size of the control. By default, cursors are advanced vertically downward based on the control's height. However, functions are provided to move the cursor back up to the previous line or create an empty line to advance the cursor downward.
@@ -35,6 +37,24 @@ Slab.EndWindow()
 ```
 
 [[Images/Cursor/Cursor_Lines.png]]
+
+The API also offers functions to indent or unindent the cursor. The anchor of the cursor is indented, thus allowing controls on subsequent lines to start at the indented locations.
+
+```lua
+	Slab.BeginWindow('Indent', {Title = "Indent"})
+	Slab.Text("Line 1")
+	Slab.Indent()
+	Slab.Text("Line 2")
+	Slab.Text("Line 3")
+	Slab.Indent()
+	Slab.Text("Line 4")
+	Slab.Unindent()
+	Slab.Unindent()
+	Slab.Text("Line 5")
+	Slab.EndWindow()
+```
+
+[[Images/Cursor/Cursor_Indent.png]]
 
 ## API
 Below is a list of functions that manage the cursor.
@@ -68,3 +88,17 @@ Controls will only be drawn within a window. If the cursor is set outside of the
 |Option|Type|Description|
 |:---:|---|---|
 |Absolute|Boolean|If true, will place the cursor using absolute coordinates.|
+
+### Indent
+Advances the anchored X position of the cursor. All subsequent lines will begin at the new cursor position. This function has no effect when columns are present.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Width|Number|How far in pixels to advance the cursor. If nil, then the default value identified by the 'Indent' property in the current style is used.|
+
+### Unindent
+Retreats the anchored X position of the cursor. All subsequent lines will begin at the new cursor position. This function has no effect when columns are present.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Width|Number|How far in pixels to retreat the cursor. If nil, then the default value identified by the 'Indent' property in the current style is used.|
