@@ -6,6 +6,8 @@
 	* [DrawCommands](#DrawCommands)
 	* [Performance](#Performance)
 	* [StyleEditor](#StyleEditor)
+* [API](#API)
+	* [SetVerbose](#SetVerbose)
 
 ## Overview
 The SlabDebug module gives developers access to various profiling and editor tools to help them find issues within their own code base or with Slab's code base. This page will go over the various available tools and how the developer may access them. This feature is in on going development so this page will be updated with each new version of Slab released.
@@ -102,3 +104,13 @@ SlabDebug.StyleEditor()
 ```
 
 [[Images/SlabDebug/SlabDebug_StyleEditor.gif]]
+
+## API
+Below is a list of functions associated with debugging Slab.
+
+### SetVerbose
+Enable/Disables internal Slab logging. Could be useful for diagnosing problems that occur inside of Slab.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|IsVerbose|Boolean|Flag to enable/disable verbose logging.|
