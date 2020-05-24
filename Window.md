@@ -68,6 +68,19 @@ end
 
 [[Images/Windows/Window_Close.gif]]
 
+The BeginWindow function also returns a boolean value that indicates if this window is open, giving developers an alternative way to manage the open state of the window.
+```lua
+local IsOpen = true
+
+function love.update(dt)
+	Slab.Update(dt)
+
+	IsOpen = Slab.BeginWindow('IsOpenExample', {Title = "My Window", IsOpen = IsOpen, AutoSizeWindowW = false, W = 150})
+	Slab.Text("Hello World")
+	Slab.EndWindow()
+end
+```
+
 ## API
 Below is a list of functions associated with the Window API.
 
@@ -108,6 +121,10 @@ This function begins the process of drawing widgets to a window. This function m
 |CanObstruct|Boolean|Sets whether this window is considered for obstruction of other windows and their controls. The default value is true.|
 |Rounding|Number|Amount of rounding to apply to the corners of the window.|
 |IsOpen|Boolean|Determines if the window is open. If this value exists within the options, a close button will appear in the corner of the window and is updated when this button is pressed to reflect the new open state of this window.
+
+|Return|Description|
+|---|---|
+|Boolean|The open state of this window. Useful for simplifying API calls by storing the result in a flag instead of a table. EndWindow must still be called regardless of the result for this value.|
 
 ### EndWindow
 This function must be called after a BeginWindow and associated widget calls. If the user fails to call this, an assertion will be thrown to alert the user.
