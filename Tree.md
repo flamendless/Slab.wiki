@@ -70,6 +70,7 @@ This function will render a tree item with an optional label. The tree can be ex
 |IconPath|String|If the Icon option is nil, then a path can be specified. Slab will load and manage the image resource.|
 |IsSelected|Boolean|If true, will render a highlight rectangle around the tree item.|
 |IsOpen|Boolean|Will force the tree item to be expanded.|
+|NoSavedSettings|Boolean|Flag to disable saving this tree's settings to the state INI file.|
 
 |Return|Description|
 |---|---|
