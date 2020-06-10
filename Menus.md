@@ -48,6 +48,8 @@ if Slab.BeginMainMenuBar() then
 
         Slab.EndMenu()
     end
+
+    Slab.EndMainMenuBar()
 end
 ```
 
