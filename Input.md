@@ -54,7 +54,7 @@ Input controls can also be configured to only accept numeric text.
 Slab.BeginWindow('MyFirstWindow', {Title = "My First Window"})
 
 if Slab.Input('MyInput', {Text = tostring(Value), ReturnOnText = false, NumbersOnly = true}) then
-	Value = tonumber(Slab.GetInputText())
+	Value = Slab.GetInputNumber()
 end
 
 Slab.EndWindow()
