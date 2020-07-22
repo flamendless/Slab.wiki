@@ -60,6 +60,7 @@ Below will be links to documentation for specific controls and functions availab
 	* [ScrollBar](ScrollBar)
 	* [Separator](Separator)
 	* [Tooltip](Tooltip)
+	* [Shader](Shader)
 * Behavior
 	* [Properties](Properties)
 	* [Cursor](Cursor)
