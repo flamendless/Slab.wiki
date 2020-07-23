@@ -37,6 +37,7 @@ The current styles can be found in the Style module. The table below lists the c
 |CheckBoxSelectedColor|Table|The color of the cross within an enabled check box.|
 |TextColor|Table|The color of all text.|
 |TextHoverBgColor|Table|The background color of a hovered text control if enabled.|
+|TextURLColor|Table|The color of the text when the URL option is present.|
 |ComboBoxColor|Table|The idle color of all combo boxes.|
 |ComboBoxHoveredColor|Table|The hovered color of all combo boxes.|
 |ComboBoxDropDownColor|Table|The idle color of the drop down section of all combo boxes.|

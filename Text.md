@@ -2,6 +2,7 @@
 * [Overview](#Overview)
 	* [Text Selectable](#Text-Selectable)
 	* [Text Formatted](#Text-Formatted)
+	* [Text URL](#Text-URL)
 * [API](#API)
 	* [Text](#Text)
 	* [TextSelectable](#TextSelectable)
@@ -60,6 +61,21 @@ Slab.EndWindow()
 ```
 
 [[Images/Text/Text_Formatted.gif]]
+
+### Text URL
+Text can also be configured to point to a URL. The text is rendered in a different color and is clickable by the user to open the link in the default browser.
+
+[[Images/Text/Text_URL.png]]
+
+```lua
+function love.update(dt)
+	Slab.Update(dt)
+
+	Slab.BeginWindow('URL_Example', {Title = "URL Example"})
+	Slab.Text("Love Website", {URL = "https://love2d.org"})
+	Slab.EndWindow()
+end
+```
 
 ## API
 Below is a list of functions associated with the Text API.
