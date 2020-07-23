@@ -47,6 +47,7 @@ Below will be links to documentation for specific controls and functions availab
 	* [Menus](Menus)
 	* [Dialog](Dialog)
 	* [Color Picker](ColorPicker)
+	* [Dock](Dock)
 * Controls
 	* [Button](Button)
 	* [Text](Text)
