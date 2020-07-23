@@ -10,6 +10,7 @@
 	* [GetInputNumber](#GetInputNumber)
 	* [GetInputCursorPos](#GetInputCursorPos)
 	* [IsInputFocused](#IsInputFocused)
+	* [IsAnyInputFocused](#IsAnyInputFocused)
 	* [SetInputFocus](#SetInputFocus)
 	* [SetInputCursorPos](#SetInputCursorPos)
 	* [SetInputCursorPosLine](#SetInputCursorPosLine)
@@ -197,6 +198,13 @@ Returns whether the input control with the given Id is focused or not.
 |Return|Description|
 |---|---|
 |Boolean|True if the input control with the given Id is focused. False otherwise.|
+
+### IsAnyInputFocused
+Returns whether any input control is focused or not.
+
+|Return|Description|
+|---|---|
+|Boolean|True if there is an input control focused. False otherwise.|
 
 ### SetInputFocus
 Sets the focus of the input control to the control with the given Id. The focus is set at the beginning of the next frame to avoid any input events from the current frame.
