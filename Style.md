@@ -45,6 +45,8 @@ The current styles can be found in the Style module. The table below lists the c
 |InputBgColor|Table|The background color of all input controls when not focused.|
 |InputEditBgColor|Table|The background color of all input controls when focused.|
 |InputSelectColor|Table|The background color of the selection rectangle of all input controls.|
+|InputSliderColor|Table|The color of the slider for an input control configured with UseSlider.|
+|MultilineTextColor|Table|The default color to use for text in a multiline input control.|
 |WindowRounding|Number|The rounding of all corners of windows.|
 |ButtonRounding|Number|The rounding of all corners of buttons.|
 |CheckBoxRounding|Number|The rounding of all corners of check boxes|

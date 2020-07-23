@@ -1,8 +1,11 @@
 ##### Table of Contents
 * [Overview](#Overview)
 * [MultiLine](#MultiLine)
+* [Slider](#Slider)
 * [API](#API)
 	* [Input](#Input)
+	* [InputNumberDrag](#InputNumberDrag)
+	* [InputNumberSlider](#InputNumberSlider)
 	* [GetInputText](#GetInputText)
 	* [GetInputNumber](#GetInputNumber)
 	* [GetInputCursorPos](#GetInputCursorPos)
@@ -79,6 +82,21 @@ The control also has an option to highlight words with a specific color through 
 
 [[Images/Input/Input_MultiLine_Highlight_Editor.png]]
 
+## Slider
+Input controls configured to accept numbers only have the ability for the user to click and drag the control to alter the number.
+
+[[Images/Input/Input_Drag.gif]]
+
+The control can also be double-clicked so that a number can be manually entered.
+
+[[Images/Input/Input_Drag_Manual.gif]]
+
+The visual representation of the control can also be configured using the UseSlider option.
+
+[[Images/Input/Input_Slider.gif]]
+
+The dragging behavior can be disabled with the NoDrag option. API functions have also been added to provide a wrap around the Input function.
+
 ## API
 Below is a list of functions associated with the Input API.
 
@@ -110,10 +128,43 @@ This function will render an input box for a user to input text in. This widget 
 |MultiLine|Boolean|Determines whether this input control should support multiple lines. If this is true, then the SelectOnFocus flag will be false. The given text will also be sanitized to remove controls characters such as '\r'. Also, the text will be left aligned.|
 |MultiLineW|Number|The width for which the lines of text should be wrapped at.|
 |Highlight|Table|A list of key-values that define what words to highlight what color. Strings should be used for the word to highlight and the value should be a table defining the color.|
+|Step|Number|The step amount for numeric controls when the user click and drags. The default value is 1.0.|
+|NoDrag|Boolean|Determines whether this numberic control allows the user to click and drag to alter the value.|
+|UseSlider|Boolean|If enabled, displays a slider inside the input control. This will only be drawn if the NumbersOnly option is set to true. The position of the slider inside the control determines the value based on the MinNumber and MaxNumber option.|
 
 |Return|Description|
 |---|---|
 |Boolean|Returns true if the user has pressed the return key while focused on this input box. If ReturnOnText is set to true, then this function will return true whenever the user has input any character into the input box.|
+
+### InputNumberDrag
+This is a wrapper function for calling the Input function which sets the proper options to set up the input box for displaying and editing numbers. The user will be able to click and drag the control to alter the value. Double-clicking inside this control will allow for manually editing the value.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Id|String|A string that uniquely identifies this Input within the context of the window.|
+|Value|Number|The value to display in the control.|
+|Min|Number|The minimum value that can be set for this number control. If nil, then this value will be set to -math.huge.|
+|Max|Number|The maximum value that can be set for this number control. If nil, then this value will be set to math.huge.|
+|Options|Table|List of options for how this input control is displayed. See Slab.Input for all options.|
+
+|Return|Description|
+|---|---|
+|Boolean|Returns true whenever this valued is modified.|
+
+### InputNumberSlider
+This is a wrapper function for calling the Input function which sets the proper options to set up the input box for displaying and editing numbers. This will also force the control to display a slider, which determines what the value stored is based on the Min and Max options. Double-clicking inside this control will allow for manually editing the value.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Id|String|A string that uniquely identifies this Input within the context of the window.|
+|Value|Number|The value to display in the control.|
+|Min|Number|The minimum value that can be set for this number control. If nil, then this value will be set to -math.huge.|
+|Max|Number|The maximum value that can be set for this number control. If nil, then this value will be set to math.huge.|
+|Options|Table|List of options for how this input control is displayed. See Slab.Input for all options.|
+
+|Return|Description|
+|---|---|
+|Boolean|Returns true whenever this valued is modified.|
 
 ### GetInputText
 Retrieves the text entered into the focused input box. Refer to the documentation for Slab.Input for an example on how to use this function.
