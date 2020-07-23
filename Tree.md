@@ -1,5 +1,6 @@
 ##### Table of Contents
 * [Overview](#Overview)
+	* [Ids](#Ids)
 * [API](#API)
 	* [BeginTree](#BeginTree)
 	* [EndTree](#EndTree)
@@ -49,6 +50,42 @@ Slab.EndWindow()
 
 [[Images/Tree/Tree_Arrow.gif]]
 
+### Ids
+The Ids of trees can either be a string or a table. If a table is used, the tree will keep a weak reference to the table. If the table is garbage collected, the tree instance is removed from the cached entry within Slab. This will help keep the memory footprint of tree instances to a minimum. The below example shows five table instances being created and slowly being removed over time.
+
+[[Images/Tree/Tree_Ids.gif]]
+
+```lua
+local Ids = {}
+
+function love.load(args)
+	love.graphics.setBackgroundColor(0.4, 0.88, 1.0)
+	Slab.Initialize(args)
+
+	for I = 1, 5, 1 do
+		table.insert(Ids, {Label = "Table " .. I})
+	end
+end
+
+local Time = -2
+
+function love.update(dt)
+	Slab.Update(dt)
+
+	Time = Time + dt
+	if Time > 2 then
+		table.remove(Ids, 1)
+		Time = 0
+	end
+
+	Slab.BeginWindow('Tree_Example', {Title = "Tree Ids"})
+	for I, V in ipairs(Ids) do
+		Slab.BeginTree(V, {Label = V.Label, IsLeaf = true})
+	end
+	Slab.EndWindow()
+end
+```
+
 ## API
 Below is a list of functions associated with the Tree API.
 
@@ -57,7 +94,7 @@ This function will render a tree item with an optional label. The tree can be ex
 
 |Parameter|Type|Description|
 |:---:|---|---|
-|Id|String|A string uniquely identifying this tree item within the context of the window.|
+|Id|String/Table|A string or table uniquely identifying this tree item within the context of the window. If the given Id is a table, then the internal Tree entry for this table will be removed once the table has been garbage collected.|
 |Options|Table|List of options for how this tree item will behave.|
 
 |Option|Type|Description|
