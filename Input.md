@@ -146,6 +146,7 @@ This is a wrapper function for calling the Input function which sets the proper 
 |Value|Number|The value to display in the control.|
 |Min|Number|The minimum value that can be set for this number control. If nil, then this value will be set to -math.huge.|
 |Max|Number|The maximum value that can be set for this number control. If nil, then this value will be set to math.huge.|
+|Step|Number|The amount to increase value when mouse delta reaches threshold.|
 |Options|Table|List of options for how this input control is displayed. See Slab.Input for all options.|
 
 |Return|Description|
