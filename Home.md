@@ -68,6 +68,7 @@ Below will be links to documentation for specific controls and functions availab
 	* [Interaction](Interaction)
 	* [Layout](Layout)
 * Information
+	* [Setup](Setup)
 	* [SlabDebug](SlabDebug)
 	* [Stats](Stats)
 	* [Save State](SaveState)
