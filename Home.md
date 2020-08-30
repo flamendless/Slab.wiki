@@ -71,3 +71,4 @@ Below will be links to documentation for specific controls and functions availab
 	* [SlabDebug](SlabDebug)
 	* [Stats](Stats)
 	* [Save State](SaveState)
+	* [Messages](Messages)
