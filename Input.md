@@ -164,6 +164,10 @@ This is a wrapper function for calling the Input function which sets the proper 
 |Max|Number|The maximum value that can be set for this number control. If nil, then this value will be set to math.huge.|
 |Options|Table|List of options for how this input control is displayed. See Slab.Input for all options.|
 
+|Option|Type|Description|
+|:---:|---|---|
+|Precision|Number|An integer in the range [0..5]. This will set the size of the fractional component.|
+
 |Return|Description|
 |---|---|
 |Boolean|Returns true whenever this valued is modified.|
