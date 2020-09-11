@@ -46,6 +46,7 @@ Initializes Slab and hooks into the required events. This function should be cal
 |Option|Type|Description|
 |:---:|---|---|
 |NoMessages|String|Disables the messaging system that warns developers of any changes in the API.|
+|NoDocks|String|Disables all docks.|
 
 ### GetVersion
 Retrieves the current version of Slab being used as a string.
