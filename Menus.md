@@ -150,6 +150,11 @@ Adds a menu item that when the user hovers over, opens up an additional context 
 |Parameter|Type|Description|
 |:---:|---|---|
 |Label|String|The label to display for this menu.|
+|Options|Table|List of options that control how this menu behaves.|
+
+|Option|Type|Description|
+|:---:|---|---|
+|Enabled|Boolean|Determines if this menu is enabled. This value is true by default. Disabled items are displayed but cannot be interacted with.|
 
 |Return|Description|
 |---|---|
@@ -181,6 +186,11 @@ Adds a menu item to a given context menu.
 |Parameter|Type|Description|
 |:---:|---|---|
 |Label|String|The label to display to the user.|
+|Options|Table|List of options that control how this menu behaves.|
+
+|Option|Type|Description|
+|:---:|---|---|
+|Enabled|Boolean|Determines if this menu is enabled. This value is true by default. Disabled items are displayed but cannot be interacted with.|
 
 |Return|Description|
 |---|---|
@@ -193,6 +203,11 @@ Adds a menu item to a given context menu. If IsChecked is true, then a check mar
 |:---:|---|---|
 |Label|String|The label to display to the user.|
 |IsChecked|Boolean|Determines if a check mark should be rendered next to the label.|
+|Options|Table|List of options that control how this menu behaves.|
+
+|Option|Type|Description|
+|:---:|---|---|
+|Enabled|Boolean|Determines if this menu is enabled. This value is true by default. Disabled items are displayed but cannot be interacted with.|
 
 |Return|Description|
 |---|---|
