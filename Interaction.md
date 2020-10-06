@@ -158,33 +158,33 @@ Checks to see if any non-Slab area of the viewport is clicked.
 |Boolean|True if any non-Slab area of the viewport is clicked. False otherwise.|
 
 ### IsKeyDown
-Checks to see if a specific key is held down. The key should be one of the love defined KeyConstant which the list can be found [here](https://love2d.org/wiki/KeyConstant).
+Checks to see if a specific key is held down. The key should be one of the love defined Scancode which the list can be found [here](https://love2d.org/wiki/Scancode).
 
 |Parameter|Type|Description|
 |:---:|---|---|
-|Key|String|A love defined key constant.|
+|Key|String|A love defined scancode.|
 
 |Return|Description|
 |---|---|
 |Boolean|True if the key is held down. False otherwise.|
 
 ### IsKeyPressed
-Checks to see if a specific key state went from up to down this frame. The key should be one of the love defined KeyConstant which the list can be found [here](https://love2d.org/wiki/KeyConstant).
+Checks to see if a specific key state went from up to down this frame. The key should be one of the love defined Scancode which the list can be found [here](https://love2d.org/wiki/Scancode).
 
 |Parameter|Type|Description|
 |:---:|---|---|
-|Key|String|A love defined key constant.|
+|Key|String|A love defined scancode.|
 
 |Return|Description|
 |---|---|
 |Boolean|True if the key state went from up to down this frame. False otherwise.|
 
 ### IsKeyReleased
-Checks to see if a specific key state went from down to up this frame. The key should be one of the love defined KeyConstant which the list can be found [here](https://love2d.org/wiki/KeyConstant).
+Checks to see if a specific key state went from down to up this frame. The key should be one of the love defined Scancode which the list can be found [here](https://love2d.org/wiki/Scancode).
 
 |Parameter|Type|Description|
 |:---:|---|---|
-|Key|String|A love defined key constant.|
+|Key|String|A love defined scancode.|
 
 |Return|Description|
 |---|---|
