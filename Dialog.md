@@ -98,6 +98,7 @@ end
 |Directory|String|The starting directory when the file dialog is open. If none is specified, the dialog will start at love.filesystem.getSourceBaseDirectory and the dialog will remember the last directory navigated to by the user between calls to this function.|
 |Type|String|The type of file dialog to use. The options are:<br>openfile: This is the default method. The user will have access to both directories and files. However, only file selections are returned.<br>opendirectory: This type is used to filter the file dialog for directories only. No files will appearin the list.<br>savefile: This type is used to select a name of a file to save. The user will be prompted if they wish to overwrite an existing file.|
 |Filters|Table|A list of filters the user can select from when browsing files. The table can contain tables or strings.<br>Table: If a table is used for a filter, it should contain two elements. The first element is the filter while the second element is the description of the filter e.g. {"*.lua", "Lua Files"}<br>String: If a raw string is used, then it should just be the filter. It is recommended to use the table option since a description can be given for each filter.|
+|IncludeParent|Boolean|This option will include the parent '..' directory item in the file/dialog list. This option is true by default.|
 
 |Return|Description|
 |---|---|
