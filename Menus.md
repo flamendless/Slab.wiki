@@ -166,12 +166,20 @@ Finishes up a BeginMenu. This function must be called if BeginMenu returns true.
 ### BeginContextMenuItem
 Opens up a context menu based on if the user right clicks on the last item. This function should be placed immediately after an item call to open up a context menu for that specific item. If this function returns true, EndContextMenu must be called.
 
+|Parameter|Type|Description|
+|:---:|---|---|
+|Button|Number|The mouse button to use for opening up this context menu.|
+
 |Return|Description|
 |---|---|
 |Boolean|Returns true if the user right clicks on the previous item call. EndContextMenu must be called in order for this to function properly.|
 
 ### BeginContextMenuWindow
 Opens up a context menu based on if the user right clicks anywhere within the window. It is recommended to place this function at the end of a window's widget calls so that Slab can catch any BeginContextMenuItem calls before this call. If this function returns true, EndContextMenu must be called.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Button|Number|The mouse button to use for opening up this context menu.|
 
 |Return|Description|
 |---|---|
