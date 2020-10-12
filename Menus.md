@@ -112,6 +112,23 @@ Slab.EndWindow()
 
 [[Images/Menus/Menu_ContextMenu_Window.gif]]
 
+Context menus can also be opened using other mouse buttons. This is handled through the first parameter of BeginContextMenuItem/BeginContextMenuWindow, which specifies which mouse button to use when opening the menu.
+```lua
+Slab.BeginWindow('Left_Mouse_Context_Menu', {Title = "Left Mouse Context Menu"})
+Slab.Button("Button")
+
+if Slab.BeginContextMenuItem(1) then
+    Slab.MenuItem("Context Menu Item 1")
+    Slab.MenuItem("Context Menu item 2")
+
+    Slab.EndContextMenu()
+end
+
+Slab.EndWindow()
+```
+
+[[Images/Menus/Menu_ContextMenu_LeftMouse.gif]]
+
 ### Menu Items
 Menu items make up the contents of a context menu. When a menu item is clicked, the function will return true. There are currently two types of menu items supported. They are the standard menu items and a checked menu item.
 
