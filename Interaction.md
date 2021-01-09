@@ -9,6 +9,8 @@
 	* [GetMousePosition](#GetMousePosition)
 	* [GetMousePositionWindow](#GetMousePositionWindow)
 	* [GetMouseDelta](#GetMouseDelta)
+	* [SetCustomMouseCursor](#SetCustomMouseCursor)
+	* [ClearCustomMouseCursor](#ClearCustomMouseCursor)
 	* [IsControlHovered](#IsControlHovered)
 	* [IsControlClicked](#IsControlClicked)
 	* [GetControlSize](#GetControlSize)
@@ -113,6 +115,22 @@ Retrieves the change in mouse coordinates from the last frame.
 |Return|Description|
 |---|---|
 |Number, Number|The X and Y coordinates of the delta from the last frame.|
+
+### SetCustomMouseCursor
+Overrides a system mouse cursor of the given type to render a custom image instead.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Type|String|The system cursor type to replace. This can be one of the following values: 'arrow', 'sizewe', 'sizens', 'sizenesw', 'sizenwse', 'ibeam', 'hand'.|
+|Image|Table|An 'Image' object created from love.graphics.newImage. If this is nil, then an empty image is created and is drawn when the system cursor is activated.|
+|Quad|Table|A 'Quad' object created from love.graphics.newQuad. This allows support for setting UVs of an image to render.|
+
+### ClearCustomMouseCursor
+Removes any override of a system mouse cursor with the given type and defaults to the OS specific mouse cursor.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Type|String|The system cursor type to remove. This can be one of the following values: 'arrow', 'sizewe', 'sizens', 'sizenesw', 'sizenwse', 'ibeam', 'hand'.|
 
 ### IsControlHovered
 Checks to see if the last control added to the window is hovered by the mouse.
