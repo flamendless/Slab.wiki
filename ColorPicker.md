@@ -31,5 +31,5 @@ Displays the color picker window.
 
 |Name|Type|Description|
 |:---:|---|---|
-|Button|String|The button the user clicked. Will either be OK or Cancel.|
+|Button|Number|The button the user clicked. 1 - OK. 0 - No Interaction. -1 - Cancel.|
 |Color|Table|The new color the user has chosen. This will always be returned.|
