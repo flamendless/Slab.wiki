@@ -105,3 +105,6 @@ Draws an image at the current cursor position. The Id uniquely identifies this i
 |SubH|Number|The height used insided the given image.|
 |WrapX|String|The horizontal wrapping mode for this image. The available options are 'clamp', 'repeat', 'mirroredrepeat', and 'clampzero'. For more information refer to the Love2D documentation on wrap modes [here](https://love2d.org/wiki/WrapMode).|
 |WrapY|String|The vertical wrapping mode for this image. The available options are 'clamp', 'repeat', 'mirroredrepeat', and 'clampzero'. For more information refer to the Love2D documentation on wrap modes [here](https://love2d.org/wiki/WrapMode).|
+|UseOutline|Boolean|If set to true, a rectangle will be drawn around the given image. If 'SubW' or 'SubH' are specified, these values will be used instead of the image's dimensions.|
+|OutlineColor|Table|The color used to draw the outline. Default color is black.|
+|OutlineW|Number|The width used for the outline. Default value is 1.|
