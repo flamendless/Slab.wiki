@@ -125,6 +125,7 @@ This function begins the process of drawing widgets to a window. This function m
 |Rounding|Number|Amount of rounding to apply to the corners of the window.|
 |IsOpen|Boolean|Determines if the window is open. If this value exists within the options, a close button will appear in the corner of the window and is updated when this button is pressed to reflect the new open state of this window.
 |NoSavedSettings|Boolean|Flag to disable saving this window's settings to the state INI file.|
+|ConstrainPosition|Boolean|Flag to constrain the position of the window to the bounds of the viewport.|
 
 |Return|Description|
 |---|---|
