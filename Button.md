@@ -59,6 +59,7 @@ Adds a button to the active window.
 |W|Number|Override the width of the button.|
 |H|Number|Override the height of the button.|
 |Disabled|Boolean|If true, the button is not interactable by the user.|
+|Image|Table|A table of options used to draw an image instead of a text label. Refer to the 'Image' documentation for a list of available options.|
 
 |Return|Description|
 |---|---|
