@@ -60,6 +60,11 @@ Adds a button to the active window.
 |H|Number|Override the height of the button.|
 |Disabled|Boolean|If true, the button is not interactable by the user.|
 |Image|Table|A table of options used to draw an image instead of a text label. Refer to the 'Image' documentation for a list of available options.|
+|Color|Table|The background color of the button when idle. The default value is the ButtonColor property in the Style's table.|
+|HoverColor|Table|The background color of the button when a mouse is hovering the control. The default value is the ButtonHoveredColor property in the Style's table.|
+|PressColor|Table|The background color of the button when the button is pressed but not released. The default value is the ButtonPressedColor property in the Style's table.|
+|PadX|Number|mount of additional horizontal space the background will expand to from the center. The default value is 20.|
+|PadY|Number|mount of additional vertical space the background will expand to from the center. The default value is 5.|
 
 |Return|Description|
 |---|---|
