@@ -108,3 +108,5 @@ Draws an image at the current cursor position. The Id uniquely identifies this i
 |UseOutline|Boolean|If set to true, a rectangle will be drawn around the given image. If 'SubW' or 'SubH' are specified, these values will be used instead of the image's dimensions.|
 |OutlineColor|Table|The color used to draw the outline. Default color is black.|
 |OutlineW|Number|The width used for the outline. Default value is 1.|
+|W|Number|The width the image should be resized to.|
+|H|Number|The height the image should be resized to.|
