@@ -93,7 +93,7 @@ Adds text to the active window.
 |Color|Table|The color to render the text.|
 |Pad|Number|How far to pad the text from the left side of the current cursor position.|
 |IsSelectable|Boolean|Whether this text is selectable using the text's Y position and the window X and width as the hot zone.|
-|IsSelectableTextOnly|Boolean|Only available if IsSelectable is true. Will use the text width instead of the window width to determine the hot zone.|
+|IsSelectableTextOnly|Boolean|Will use the text width instead of the window width to determine the hot zone. Will set IsSelectable to true if that option is missing.|
 |IsSelected|Boolean|Forces the hover background to be rendered.|
 |SelectOnHover|Boolean|Returns true if the user is hovering over the hot zone of this text.|
 |HoverColor|Table|The color to render the background if the IsSelected option is true.|
