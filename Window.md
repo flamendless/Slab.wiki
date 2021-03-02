@@ -8,6 +8,8 @@
 	* [GetWindowContentSize](#GetWindowContentSize)
 	* [GetWindowActiveSize](#GetWindowActiveSize)
 	* [IsWindowAppearing](#IsWindowAppearing)
+	* [PushID](#PushID)
+	* [PopID](#PopID)
 
 ## Overview
 Creating windows are required to render any controls. Below is an example of creating a simple window with a title bar.
@@ -168,3 +170,13 @@ Is the current window appearing this frame. This will return true if BeginWindow
 |Return|Description|
 |---|---|
 |Boolean|True if the window is appearing this frame. False otherwise.|
+
+### PushID
+Pushes a custom ID onto a stack. This allows developers to differentiate between similar controls such as text controls.
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|ID|String|The custom ID to add.|
+
+### PopID
+Pops the last custom ID from the stack.
