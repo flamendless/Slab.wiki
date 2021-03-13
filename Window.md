@@ -47,7 +47,7 @@ If the contents of a window cannot fit within the bounds of the window, then scr
 
 [[Images/Windows/Window_Scroll.gif]]
 
-Windows, by default, will have sizers for all sides active. Through the SizerFilter option, only certain sides of a window can be resized.
+Windows using auto-sizing (AutoSizeWindow = false) will have window edge sizers enabled on all sides by default. The SizerFilter option allows developers to choose which sides are enabled.
 ```lua
 Slab.BeginWindow('SizerExample', {Title = "SizerExample", AutoSizeWindow = false, SizerFilter = {'W', 'E'}})
 Slab.EndWindow()
