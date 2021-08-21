@@ -167,6 +167,8 @@ This is a wrapper function for calling the Input function which sets the proper 
 |Option|Type|Description|
 |:---:|---|---|
 |Precision|Number|An integer in the range [0..5]. This will set the size of the fractional component.|
+|NeedDrag|Boolean| This will determine if slider needs to be dragged before changing value, otherwise just clicking in the slider will adjust the value into the clicked value. Default is `true`.
+
 
 |Return|Description|
 |---|---|
