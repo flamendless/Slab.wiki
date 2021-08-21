@@ -8,6 +8,7 @@
 	* [EndLayout](#EndLayout)
 	* [SetLayoutColumn](#SetLayoutColumn)
 	* [GetLayoutSize](#GetLayoutSize)
+	* [GetColumnCount](#GetColumnCount)
 
 ## Overview
 The layout API allows for controls to be grouped together and aligned to a specific position based on the window. These controls can be aligned to the left, the center, or the right part of a window horizontally. They can also be aligned to the top, the center, or the bottom vertically in a window. Multiple controls can be declared on the same line and the API will properly align the controls on the same line.
@@ -66,3 +67,10 @@ Retrieves the size of the active layout. If there are columns, then the size of 
 |Return|Description|
 |---|---|
 |Number, Number|The width and height of the active layout. 0 is returned if no layout is active.|
+
+### GetColumnCount
+Retrieves the number of columns of the active layout.
+
+|Return|Description|
+|---|---|
+|Number|The number of columns of the active layout. 0 is returned if no layout is active.|
