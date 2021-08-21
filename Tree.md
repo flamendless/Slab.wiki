@@ -102,7 +102,7 @@ This function will render a tree item with an optional label. The tree can be ex
 |Label|String|The text to be rendered for this tree item.|
 |Tooltip|String|The text to be rendered when the user hovers over this tree item.|
 |IsLeaf|Boolean|If this is true, this tree item will not be expandable/collapsable.|
-|OpenWithHighlight|Boolean|If this is true, the tree will be expanded/collapsed when the user hovers over the hot zone of this tree item. If this is false, the user must click the expand/collapse icon to interact with this tree item.|
+|OpenWithHighlight|Boolean|If this is true, the tree will be expanded/collapsed when the user hovers over the hot zone of this tree item. If this is false, the user must click the expand/collapse icon to interact with this tree item. Default is `true`|
 |Icon|Table|List of options to use for drawing the icon. Refer to the 'Image' documentation for more information.|
 |IsSelected|Boolean|If true, will render a highlight rectangle around the tree item.|
 |IsOpen|Boolean|Will force the tree item to be expanded.|
