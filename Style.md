@@ -136,7 +136,7 @@ local Result = Style.API.SetStyle("dark")
 ```
 
 ### LoadStyle
-Loads a .style file at the given path.
+Loads a .style file at the given path. This should be called after `Slab.Initialize`
 
 |Parameter|Type|Description|
 |:---:|---|---|
