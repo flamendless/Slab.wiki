@@ -4,6 +4,7 @@
 	* [EnableDocks](#EnableDocks)
 	* [DisableDocks](#DisableDocks)
 	* [SetDockOptions](#SetDockOptions)
+	* [WindowToDock](#WindowToDock)
 
 ## Overview
 Slab offers the ability for windows to be docked to a particular side of the viewport. These docked windows will be rendered on top of other windows and can be resized based on the dock position. These docked windows can also be untethered and return to be a floating state.
@@ -38,3 +39,6 @@ Set options for a dock type.
 |Option|Type|Description|
 |:---:|---|---|
 |NoSavedSettings|Boolean|Flag to disable saving a dock's settings to the state INI file.|
+
+### WindowToDock
+Programmatically set a window to a dock.
