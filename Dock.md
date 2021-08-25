@@ -41,4 +41,8 @@ Set options for a dock type.
 |NoSavedSettings|Boolean|Flag to disable saving a dock's settings to the state INI file.|
 
 ### WindowToDock
-Programmatically set a window to a dock.
+Programmatically set a window to a dock. Must be called within `BeginWindow` and `EndWindow`
+
+|Parameter|Type|Description|
+|:---:|---|---|
+|Type|String|The type of dock to set the window on. This can be 'Left', 'Right', or 'Bottom'.|
