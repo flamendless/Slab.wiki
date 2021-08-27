@@ -49,10 +49,12 @@ Programmatically set a window to a dock. Must be called within `BeginWindow` and
 
 Sample usage of `WindowToDock`:
 ```lua
+--only once
 local flag = false
 local flag2 = false
 local flag3 = false
 
+--in update
 	Slab.BeginWindow("test", {
 		Title = "test",
 		W = 320,
@@ -84,4 +86,5 @@ local flag3 = false
 	Slab.EndWindow()
 ```
 `Window`'s `W` option is applied only to `Left` and `Right` docks while `H` for `Bottom`
+
 (Note that in future release, storing of `flags` will be stored internally so users wont have to deal with it)
