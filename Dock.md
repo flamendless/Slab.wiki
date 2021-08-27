@@ -46,3 +46,42 @@ Programmatically set a window to a dock. Must be called within `BeginWindow` and
 |Parameter|Type|Description|
 |:---:|---|---|
 |Type|String|The type of dock to set the window on. This can be 'Left', 'Right', or 'Bottom'.|
+
+Sample usage of `WindowToDock`:
+```lua
+local flag = false
+local flag2 = false
+local flag3 = false
+
+	Slab.BeginWindow("test", {
+		Title = "test",
+		W = 320,
+	})
+		if not flag then
+ 			Slab.WindowToDock("Left")
+			flag = true
+		end
+	Slab.EndWindow()
+
+	Slab.BeginWindow("test2", {
+		Title = "test2",
+		W = 160,
+	})
+		if not flag2 then
+			Slab.WindowToDock("Right")
+			flag2 = true
+		end
+	Slab.EndWindow()
+
+	Slab.BeginWindow("test3", {
+		Title = "test3",
+		H = 120
+	})
+		if not flag3 then
+			Slab.WindowToDock("Bottom")
+			flag3 = true
+		end
+	Slab.EndWindow()
+```
+`Window`'s `W` option is applied only to `Left` and `Right` docks while `H` for `Bottom`
+(Note that in future release, storing of `flags` will be stored internally so users wont have to deal with it)
