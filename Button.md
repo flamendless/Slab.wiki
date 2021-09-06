@@ -65,6 +65,7 @@ Adds a button to the active window.
 |PressColor|Table|The background color of the button when the button is pressed but not released. The default value is the ButtonPressedColor property in the Style's table.|
 |PadX|Number|mount of additional horizontal space the background will expand to from the center. The default value is 20.|
 |PadY|Number|mount of additional vertical space the background will expand to from the center. The default value is 5.|
+|VLines|Number|number of lines in a multiline button text. The default value is 1|
 
 |Return|Description|
 |---|---|
