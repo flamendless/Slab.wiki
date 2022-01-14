@@ -98,6 +98,28 @@ The visual representation of the control can also be configured using the UseSli
 
 The dragging behavior can be disabled with the NoDrag option. API functions have also been added to provide a wrap around the Input function.
 
+## Password
+
+Masks the input with the set password character (or string!).
+
+```lua
+local str = "sample pw"
+local pw_char = "*"
+local show_pw = true
+
+function love.update(dt)
+	Slab.Update(dt)
+	Slab.BeginWindow("sample", {Title = "Sample"})
+	Slab.Text("Password")
+	Slab.SameLine()
+	if Slab.Input("pw", {Text = str, IsPassword = show_pw, PasswordChar = pw_char}) then str = Slab.GetInputText() end
+	Slab.Text("Password Char Mask")
+	Slab.SameLine()
+	if Slab.Input("pw_char", {Text = pw_char}) then pw_char = Slab.GetInputText() end
+	if Slab.CheckBox(show_pw, "show pw") then show_pw = not show_pw end
+end
+```
+
 ## API
 Below is a list of functions associated with the Input API.
 
@@ -132,6 +154,8 @@ This function will render an input box for a user to input text in. This widget 
 |Step|Number|The step amount for numeric controls when the user click and drags. The default value is 1.0.|
 |NoDrag|Boolean|Determines whether this numberic control allows the user to click and drag to alter the value.|
 |UseSlider|Boolean|If enabled, displays a slider inside the input control. This will only be drawn if the NumbersOnly option is set to true. The position of the slider inside the control determines the value based on the MinNumber and MaxNumber option.|
+|IsPassword|Boolean|If enabled, mask the text with another character. Default is false.|
+|PasswordChar|Char/String|Sets the character or string to use along with IsPassword flag. Default is "*"|
 
 |Return|Description|
 |---|---|
