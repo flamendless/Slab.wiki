@@ -102,6 +102,8 @@ The dragging behavior can be disabled with the NoDrag option. API functions have
 
 Masks the input with the set password character (or string!).
 
+![slab_password_demo_gif](https://user-images.githubusercontent.com/17418737/149522079-f956f7d8-c879-4d24-80f6-b991f26be124.gif)
+
 ```lua
 local str = "sample pw"
 local pw_char = "*"
