@@ -62,6 +62,10 @@ Below is a list of functions that manage the cursor.
 ### NewLine
 This forces the cursor to advance to the next line based on the height of the current font.
 
+|Parameter|Type|Description|
+|:---:|---|---|
+|n|+ Integer|Number of newlines to use. Default is 1|
+
 ### SameLine
 This forces the cursor to move back up to the same line as the previous widget. By default, all Slab widgets will advance the cursor to the next line based on the height of the current line. By using this call with other widget calls, the user will be able to set up multiple widgets on the same line to control how a window may look.
 
