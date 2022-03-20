@@ -116,7 +116,7 @@ This function begins the process of drawing widgets to a window. This function m
 |AutoSizeWindow|Boolean|Automatically updates the window size to match the content size. The default value is true.|
 |AutoSizeWindowW|Boolean|Automatically update the window width to match the content size. This value is taken from AutoSizeWindow by default.|
 |AutoSizeWindowH|Boolean|Automatically update the window height to match the content size. This value is taken from AutoSizeWindow by default.|
-|AutoSizeContent|Boolean|The content size of the window is automatically updated with each new widget. The default value is true.|
+|AutoSizeContent|Boolean|The content size of the window is automatically updated with each new widget. If this is false, the scrollbar will not be shown anymore. The default value is true.|
 |Layer|String|The layer to which to draw this window. This is used internally and should be ignored by the user.|
 |ResetPosition|Boolean|Determines if the window should reset any delta changes to its position.|
 |ResetSize|Boolean|Determines if the window should reset any delta changes to its size.|
