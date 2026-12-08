@@ -131,6 +131,7 @@ This function begins the process of drawing widgets to a window. This function m
 |ShowMinimize|Boolean|Flag to show a minimize button in the title bar of the window. Default is `true`.|
 |ShowScrollbarX|Boolean|Flag to show the horizontal scrollbar regardless of the window and content internal state. Default is `false`.|
 |ShowScrollbarY|Boolean|Flag to show the vertical scrollbar regardless of the window and content internal state. Default is `false`.|
+|DisableDocks|Table|List of dock types to disable for this window. Valid values are 'Left', 'Right', 'Bottom'. When set, the dock overlay for the specified sides will not appear while dragging this window.|
 
 |Return|Description|
 |---|---|
